@@ -10,7 +10,6 @@ msgstr ""
 "X-Max-Bytes: 255\n"
 
 #: src/aprs.rs:936
-#, fuzzy
 msgid "slot C restored"
 msgstr "C slot visszaállítva"
 
@@ -20,32 +19,26 @@ msgid "restored"
 msgstr "visszaállt"
 
 #: src/link.rs:1319
-#, fuzzy
 msgid "receive-only build: no transmit"
 msgstr "csak vételi változat: nincs adás"
 
 #: src/link.rs:1323
-#, fuzzy
 msgid "KISS on: one engine at a time"
 msgstr "KISS be: egyszerre egy motor"
 
 #: src/link.rs:1326
-#, fuzzy
 msgid "Hybrid mode off: subscribe to frames first"
 msgstr "Hibrid mód ki: előbb iratkozz fel a keretekre"
 
 #: src/link.rs:1331
-#, fuzzy
 msgid "Low Power Mode: nothing is sent"
 msgstr "Alacsony fogyasztású mód: nincs adás"
 
 #: src/link.rs:2209
-#, fuzzy
 msgid "name: printable ASCII only"
 msgstr "név: csak nyomtatható ASCII"
 
 #: src/link.rs:2212
-#, fuzzy
 msgid "zone: no such zone"
 msgstr "zóna: nincs ilyen zóna"
 
@@ -55,22 +48,18 @@ msgid "mode or step out of range"
 msgstr "mód vagy lépés tartományon kívül"
 
 #: src/link.rs:2245
-#, fuzzy
 msgid "position: latitude -90 to 90, longitude -180 to 180"
 msgstr "pozíció: szélesség -90-90, hosszúság -180-180"
 
 #: src/link.rs:2269
-#, fuzzy
 msgid "name: 1 to 16 printable characters"
 msgstr "név: 1-16 nyomtatható karakter"
 
 #: src/link.rs:2271
-#, fuzzy
 msgid "resume out of range"
 msgstr "folytatás: hibás érték"
 
 #: src/link.rs:2275
-#, fuzzy
 msgid "priority channel out of range"
 msgstr "prioritási csatorna tartományon kívül"
 
@@ -80,82 +69,66 @@ msgid "start and end: 18 to 1300 MHz, end above start"
 msgstr "kezdet és vég: 18-1300 MHz, a vég a kezdet felett"
 
 #: src/link.rs:2300
-#, fuzzy
 msgid "step or mode out of range"
 msgstr "lépés vagy mód tartományon kívül"
 
 #: src/link.rs:2316
-#, fuzzy
 msgid "callsign: capitals, digits and -, 3 to 9"
 msgstr "hívójel: nagybetűk, számjegyek és -, 3-9"
 
 #: src/link.rs:2330
-#, fuzzy
 msgid "1016 contacts"
 msgstr "1016 névjegy"
 
 #: src/link/lists.rs:201
-#, fuzzy
 msgid "quick message: up to 67 printable characters, no | ~ {"
 msgstr "gyorsüzenet: max. 67 nyomtatható karakter, | ~ { nélkül"
 
 #: src/link/lists.rs:222
-#, fuzzy
 msgid "source: 0 marked, 1 APRS, 2 link, 3 grid"
 msgstr "forrás: 0 jelölt, 1 APRS, 2 kapcsolat, 3 lokátor"
 
 #: src/link/lists.rs:225
-#, fuzzy
 msgid "2032 waypoints"
 msgstr "2032 útpont"
 
 #: src/link/lists.rs:240
-#, fuzzy
 msgid "symbols: 1 to 16 of 0-9 A-D * #"
 msgstr "szimbólumok: 1-16 a 0-9 A-D * # közül"
 
 #: src/link/lists.rs:241
-#, fuzzy
 msgid "name: up to 10 printable characters"
 msgstr "név: max. 10 nyomtatható karakter"
 
 #: src/link/lists.rs:267
-#, fuzzy
 msgid "capcode: named already"
 msgstr "capcode: már van neve"
 
 #: src/link/lists.rs:283
-#, fuzzy
 msgid "48 skipped frequencies at most"
 msgstr "max. 48 kihagyott frekvencia"
 
 #: src/link/lists.rs:287
-#, fuzzy
 msgid "skip: within the range's start and end"
 msgstr "kihagyás: a tartomány kezdete és vége között"
 
 #: src/link/lists.rs:290
-#, fuzzy
 msgid "skip: each frequency once"
 msgstr "kihagyás: minden frekvencia egyszer"
 
 #: src/link/scope.rs:79
-#, fuzzy
 msgid "the scope is on the other port"
 msgstr "a spektrum a másik porton van"
 
 #: src/link/scope.rs:82
-#, fuzzy
 msgid "transmitting: no scope while keyed"
 msgstr "adás: adás közben nincs spektrum"
 
 #: src/link/scope.rs:85
-#, fuzzy
 msgid "channel-only mode: no scope (PIN-5)"
 msgstr "csak csatorna mód: nincs spektrum (PIN-5)"
 
 #: src/link/scope.rs:90
-#, fuzzy
 msgid "Low Power Mode: no scope (PWR-24.4)"
 msgstr "Alacsony fogy. mód: nincs spektrum (PWR-24.4)"
 
@@ -165,17 +138,14 @@ msgid "a scan is running: stop the scan first"
 msgstr "pásztázás fut: előbb állítsd le"
 
 #: src/link/scope.rs:96
-#, fuzzy
 msgid "another mode has the receiver: leave it first"
 msgstr "egy másik mód használja a vevőt: előbb lépj ki"
 
 #: src/link/scope.rs:100
-#, fuzzy
 msgid "the radio is in a menu: home first"
 msgstr "a rádió menüben van: előbb a főképernyőre"
 
 #: src/link/scope.rs:103
-#, fuzzy
 msgid "centre: 18-630 or 756-1300 MHz"
 msgstr "közép: 18-630 vagy 756-1300 MHz"
 
@@ -185,132 +155,106 @@ msgid "step: a tuning step from 5 kHz"
 msgstr "lépés: hangolási lépés 5 kHz-től"
 
 #: src/link/scope.rs:112
-#, fuzzy
 msgid "bars: 30, 60, 120 or 240"
 msgstr "oszlopok: 30, 60, 120 vagy 240"
 
 #: src/link/scope.rs:140
-#, fuzzy
 msgid "opened over the link"
 msgstr "megnyitva a kapcsolaton át"
 
 #: src/link/sub.rs:180
-#, fuzzy
 msgid "Hybrid mode is on the other port"
 msgstr "A hibrid mód a másik porton van"
 
 #: src/link/sub.rs:724
-#, fuzzy
 msgid "No callsign: MENU 0 8 6 1"
 msgstr "Nincs hívójel: MENU 0 8 6 1"
 
 #: src/link/sub.rs:727
-#, fuzzy
 msgid "Callsign over 6: APRS can't carry it"
 msgstr "Hívójel 6 felett: az APRS nem viszi"
 
 #: src/link/sub.rs:734
-#, fuzzy
 msgid "to: 1-9 capitals, digits and -"
 msgstr "címzett: 1-9 nagybetű, számjegy és -"
 
 #: src/link/sub.rs:737
-#, fuzzy
 msgid "message: 1-67 printable characters, no | ~ {"
 msgstr "üzenet: 1-67 nyomtatható karakter, | ~ { nélkül"
 
 #: src/link/sub.rs:854
-#, fuzzy
 msgid "custom path: one or two entries like WIDE2-2"
 msgstr "saját útvonal: egy vagy két elem, pl. WIDE2-2"
 
 #: src/link/sub.rs:867
-#, fuzzy
 msgid "message sound or symbol out of range"
 msgstr "üzenethang vagy szimbólum tartományon kívül"
 
 #: src/link/sub.rs:870
-#, fuzzy
 msgid "TX delay: 10-100 (in 10 ms); Deviation: 0-2"
 msgstr "TX késleltetés: 10-100 (10 ms-onként); Deviáció: 0-2"
 
 #: src/link/sub.rs:873
-#, fuzzy
 msgid "comment: up to 40 characters"
 msgstr "megjegyzés: max. 40 karakter"
 
 #: src/link/sub.rs:876
-#, fuzzy
 msgid "ambiguity, Mic-E or telemetry out of range"
 msgstr "pontatlanság, Mic-E vagy telemetria tartományon kívül"
 
 #: src/link/sub.rs:887
-#, fuzzy
 msgid "smart beaconing: preset 0-3; each value in range, the slow speed under the fast"
 msgstr "smart beaconing: profil 0-3; minden érték tartományban, a lassú sebesség a gyors alatt"
 
 #: src/link/sub.rs:895
-#, fuzzy
 msgid "message retries: 0-4"
 msgstr "üzenetismétlések: 0-4"
 
 #: src/link/sub.rs:901
-#, fuzzy
 msgid "text rate: 0-3 (all, every 2nd, 4th or 8th)"
 msgstr "szöveg gyakorisága: 0-3 (mind, minden 2., 4. vagy 8.)"
 
 #: src/link/sub.rs:914
-#, fuzzy
 msgid "auto reply: on/off and a delay of 0-3"
 msgstr "automatikus válasz: be/ki és 0-3 késleltetés"
 
 #: src/link/sub.rs:917
-#, fuzzy
 msgid "auto reply to: capitals, digits, - and *, up to 9"
 msgstr "auto válasz címzett: nagybetűk, számjegyek, - és *, max. 9"
 
 #: src/link/sub.rs:920
-#, fuzzy
 msgid "auto reply: up to 45 printable characters"
 msgstr "automatikus válasz: max. 45 nyomtatható karakter"
 
 #: src/link/sub.rs:932
-#, fuzzy
 msgid "frequency: APRS takes 64-300 or 430-440 MHz"
 msgstr "frekvencia: APRS 64-300 vagy 430-440 MHz"
 
 #: src/link/sub.rs:939
-#, fuzzy
 msgid "beacon mode out of range"
 msgstr "beacon mód tartományon kívül"
 
 #: src/link/sub.rs:942
-#, fuzzy
 msgid "power or beacon after voice out of range"
 msgstr "teljesítmény vagy beszéd utáni beacon tartományon kívül"
 
 #: src/link/sub.rs:945
-#, fuzzy
 msgid "path: none, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS, or custom once set"
 msgstr "útvonal: nincs, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS vagy saját, ha be van állítva"
 
 #: src/link/sub.rs:948
-#, fuzzy
 msgid "digipeater out of range"
 msgstr "digipeater tartományon kívül"
 
 #: src/link/sub.rs:951
-#, fuzzy
 msgid "SSID: 0-15"
 msgstr "SSID: 0-15"
 
 #: src/link/sub.rs:954
-#, fuzzy
 msgid "FX.25: 0 (off), 16, 32 or 64 check bytes"
 msgstr "FX.25: 0 (ki), 16, 32 vagy 64 ellenőrző bájt"
 
 #: src/local.rs:213
-#, fuzzy
 msgid "no position"
 msgstr "nincs pozíció"
 
@@ -325,97 +269,79 @@ msgid "Watch, resume, priority, ranges, skips."
 msgstr "Figyelés, folytatás, prioritás, tartomány, kihagyás."
 
 #: src/screens/advanced.rs:47
-#, fuzzy
 msgid "Browse channels and zones, add a repeater."
 msgstr "Csatornák és zónák böngészése, átjátszó hozzáadása."
 
 #: src/screens/advanced.rs:48
-#, fuzzy
 msgid "FM, scope, counter, HF, crossband, tones, ACARS."
 msgstr "FM, spektrum, számláló, HF, crossband, hangok, ACARS."
 
 #: src/screens/advanced.rs:49
-#, fuzzy
 msgid "Event log, pagers, DTMF, weather alerts."
 msgstr "Eseménynapló, pagerek, DTMF, időjárási riasztások."
 
 #: src/screens/advanced.rs:50
-#, fuzzy
 msgid "Heard, messages, beacons, your station."
 msgstr "Hallott, üzenetek, beaconok, saját állomás."
 
 #: src/screens/advanced.rs:51
-#, fuzzy
 msgid "GPS, position, units, time zone, clock."
 msgstr "GPS, pozíció, mértékegységek, időzóna, óra."
 
 #: src/screens/advanced.rs:52
-#, fuzzy
 msgid "Theme, layout, backlight, sounds, power."
 msgstr "Téma, elrendezés, háttérfény, hangok, energia."
 
 #: src/screens/advanced.rs:53
-#, fuzzy
 msgid "Timeout, VOX, mic gain, DTMF, callsign, ID."
 msgstr "TOT, VOX, mikr. erősítés, DTMF, hívójel, ID."
 
 #: src/screens/advanced.rs:54
-#, fuzzy
 msgid "Keys, links, PIN, region, receiver, reset."
 msgstr "Gombok, kapcsolatok, PIN, régió, vevő, visszaállítás."
 
 #: src/screens/autoreply.rs:108
-#, fuzzy
 msgid "On, but no message yet: nothing is sent."
 msgstr "Be, de még nincs üzenet: nincs adás."
 
 #: src/screens/autoreply.rs:110
-#, fuzzy
 msgid "One reply per station, then none for 30 min."
 msgstr "Állomásonként egy válasz, utána 30 percig semmi."
 
 #: src/screens/browse.rs:49
-#, fuzzy
 msgid "Its settings, in place on the active slot"
 msgstr "Beállításai, helyben az aktív sloton"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/browse.rs:49
-#, fuzzy
 msgctxt "rm08"
 msgid "Its settings, on the active slot"
 msgstr "Beállításai, az aktív sloton"
 
 #: src/screens/browse.rs:50
-#, fuzzy
 msgid "Up to 16 characters"
 msgstr "Max. 16 karakter"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/browse.rs:50
-#, fuzzy
 msgctxt "rm08"
 msgid "Up to 16 letters"
 msgstr "Max. 16 betű"
 
 #: src/screens/browse.rs:51
-#, fuzzy
 msgid "To another zone, or none"
 msgstr "Másik zónába, vagy egyikbe sem"
 
 #: src/screens/browse.rs:52
-#, fuzzy
 msgid "Changes its place in its zone"
 msgstr "Megváltoztatja a helyét a zónájában"
 
 #: src/screens/browse.rs:53
-#, fuzzy
 msgid "The active slot goes to this channel"
 msgstr "Az aktív slot erre a csatornára vált"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/browse.rs:53
-#, fuzzy
 msgctxt "rm08"
 msgid "The active slot goes to it"
 msgstr "Az aktív slot erre vált"
@@ -426,19 +352,16 @@ msgid "Left out of every scan"
 msgstr "Kimarad minden pásztázásból"
 
 #: src/screens/browse.rs:55
-#, fuzzy
 msgid "Out of the lists; still there by number"
 msgstr "Listákon nincs; számmal elérhető"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/browse.rs:55
-#, fuzzy
 msgctxt "rm08"
 msgid "Out of lists; kept by number"
 msgstr "Listákon nincs; számmal elérhető"
 
 #: src/screens/browse.rs:56
-#, fuzzy
 msgid "Asks first"
 msgstr "Előbb rákérdez"
 
@@ -453,96 +376,79 @@ msgid "skipped in scans"
 msgstr "pásztázáskor kihagyva"
 
 #: src/screens/browse.rs:339
-#, fuzzy
 msgid "hidden in lists"
 msgstr "listákban rejtve"
 
 #: src/screens/browse.rs:339
-#, fuzzy
 msgid "shown in lists"
 msgstr "listákban látható"
 
 #: src/screens/browse.rs:354
-#, fuzzy
 msgid "256 channels at most"
 msgstr "max. 256 csatorna"
 
 #: src/screens/browse.rs:455
-#, fuzzy
 msgid "pick A or B"
 msgstr "A vagy B?"
 
 #: src/ui/rm08/browse.rs:170
-#, fuzzy
 msgid "A zone's channels, by number"
 msgstr "Egy zóna csatornái, szám szerint"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:170
-#, fuzzy
 msgctxt "rm08"
 msgid "A zone's channels in order"
 msgstr "Egy zóna csatornái sorban"
 
 #: src/ui/rm08/browse.rs:172
-#, fuzzy
 msgid "Every channel, zoned or not"
 msgstr "Minden csatorna, zónában vagy sem"
 
 #: src/ui/rm08/browse.rs:173
-#, fuzzy
 msgid "Channels heard lately, from the event log"
 msgstr "Nemrég hallott csatornák, az eseménynaplóból"
 
 #: src/ui/rm08/browse.rs:174
-#, fuzzy
 msgid "Channels with a position, nearest first"
 msgstr "Pozícióval bíró csatornák, legközelebbi elöl"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:174
-#, fuzzy
 msgctxt "rm08"
 msgid "Channels with a place, nearest first"
 msgstr "Hellyel bíró csatornák, legközelebbi elöl"
 
 #: src/ui/rm08/browse.rs:175
-#, fuzzy
 msgid "Saved FM stations: the FM screen's OK"
 msgstr "Mentett FM adók: az FM képernyő OK-ja"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:175
-#, fuzzy
 msgctxt "rm08"
 msgid "FM stations saved with Push or MENU on the FM screen"
 msgstr "Az FM képernyőn Push vagy MENU gombbal mentett FM adók"
 
 #: src/ui/rm08/browse.rs:176
-#, fuzzy
 msgid "Every channel on this band"
 msgstr "Minden csatorna ezen a sávon"
 
 #: src/ui/rm08/browse.rs:196
-#, fuzzy
 msgid "Knob picks the zone; OK moves it"
 msgstr "Tekerő választ zónát; OK áthelyezi"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:196
-#, fuzzy
 msgctxt "rm08"
 msgid "Knob picks the zone; Push or MENU moves it"
 msgstr "Tekerő választ zónát; Push vagy MENU áthelyezi"
 
 #: src/ui/rm08/browse.rs:197
-#, fuzzy
 msgid "Knob steps 1, left and right 10; OK sets it"
 msgstr "Tekerő 1-esével, bal-jobb 10-esével; OK beállítja"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:197
-#, fuzzy
 msgctxt "rm08"
 msgid "Knob steps 1, BAND 10 up; Push or MENU sets it"
 msgstr "Tekerő 1-esével, BAND 10 fel; Push vagy MENU beállítja"
@@ -554,120 +460,99 @@ msgstr "Minden beállítás és a PIN, csatornák, zónák, tartomány-profilok,
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:83
-#, fuzzy
 msgctxt "rm08"
 msgid "Settings, PIN, channels, zones, ranges, messages, event log, home channel, waypoints. Setup runs again."
 msgstr "Beállítások, PIN, csatornák, zónák, tartományok, üzenetek, napló, kezdőcsatorna, útpontok. Beállítás újra."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:83
-#, fuzzy
 msgctxt "xl"
 msgid "Every setting and the PIN, channels, zones, ranges, home channel, messages, event log, waypoints. Setup runs again."
 msgstr "Minden beállítás, PIN, csatornák, zónák, tartományok, kezdőcsatorna, üzenetek, napló, útpontok. Újra beállítás."
 
 #: src/screens/confirm.rs:84
-#, fuzzy
 msgid "Calibration, the SSB patch, the bootloader."
 msgstr "Kalibráció, az SSB patch, a bootloader."
 
 #: src/screens/confirm.rs:87
-#, fuzzy
 msgid "Every other channel, and the zone it was in."
 msgstr "Minden más csatorna, és a zóna, amelyben volt."
 
 #: src/screens/confirm.rs:88
-#, fuzzy
 msgid "Its channels: they move to no zone and stay in All."
 msgstr "Csatornái: zóna nélkül maradnak a Mind listában."
 
 #: src/screens/confirm.rs:89
-#, fuzzy
 msgid "Its skipped frequencies too."
 msgstr "A kihagyott frekvenciái is."
 
 #: src/screens/confirm.rs:89
-#, fuzzy
 msgid "Every other range preset, and the channels."
 msgstr "Minden más tartomány-profil és a csatornák."
 
 #: src/screens/confirm.rs:90
-#, fuzzy
 msgid "The channels and frequencies themselves, and the range presets."
 msgstr "Maguk a csatornák és frekvenciák, és a tartomány-profilok."
 
 #: src/screens/confirm.rs:91
-#, fuzzy
 msgid "The HF VFOs and your channels."
 msgstr "A HF VFO-k és a csatornáid."
 
 #: src/screens/confirm.rs:92
-#, fuzzy
 msgid "The RX tone is already set. BACK leaves TX as it is."
 msgstr "Az RX hang már be van állítva. BACK a TX-et úgy hagyja."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:92
-#, fuzzy
 msgctxt "rm08"
 msgid "The RX tone is already set. EXIT leaves TX as it is."
 msgstr "Az RX hang már be van állítva. EXIT a TX-et úgy hagyja."
 
 #: src/screens/confirm.rs:95
-#, fuzzy
 msgid "Ferrite's record of it. It changed since Ferrite first read it: another firmware may have written it."
 msgstr "A Ferrite feljegyzése. Megváltozott, mióta a Ferrite először olvasta: talán egy másik firmware írta."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:95
-#, fuzzy
 msgctxt "xl"
 msgid "Ferrite's record of it: another firmware may have changed it since."
 msgstr "A Ferrite feljegyzése: azóta talán más firmware módosította."
 
 #: src/screens/confirm.rs:96
-#, fuzzy
 msgid "The calibration, read only. Each value is checked first: it is used only if all of them pass."
 msgstr "A kalibráció, csak olvasható. Minden értéket ellenőriz: csak akkor használja, ha mind megfelel."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:96
-#, fuzzy
 msgctxt "rm08"
 msgid "The calibration, read only, used only if all checks pass."
 msgstr "A kalibráció, csak olvasható; csak akkor használja, ha minden ellenőrzés jó."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:96
-#, fuzzy
 msgctxt "xl"
 msgid "The calibration, read only, used only if every value passes its check."
 msgstr "Kalibráció, csak olvasható; csak ha minden érték megfelel."
 
 #: src/screens/confirm.rs:101
-#, fuzzy
 msgid "The VFO's frequency and settings: the channel's take their place."
 msgstr "A VFO frekvenciája és beállításai: a csatornáéi lépnek helyükbe."
 
 #: src/screens/confirm.rs:102
-#, fuzzy
 msgid "The channel, untouched: V/M goes back to it."
 msgstr "A csatorna, érintetlenül: V/M visszavisz rá."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:102
-#, fuzzy
 msgctxt "rm08"
 msgid "The channel; V/M: back to it."
 msgstr "A csatorna; V/M: vissza rá."
 
 #: src/screens/confirm.rs:172
-#, fuzzy
 msgid "cleared"
 msgstr "törölve"
 
 #: src/screens/confirm.rs:212
-#, fuzzy
 msgid "in the channel"
 msgstr "a csatornában"
 
@@ -677,178 +562,146 @@ msgid "none selected"
 msgstr "nincs kijelölve"
 
 #: src/screens/contacts.rs:305
-#, fuzzy
 msgid "deleted"
 msgstr "törölve"
 
 #: src/screens/contacts.rs:305
-#, fuzzy
 msgid "not deleted"
 msgstr "nincs törölve"
 
 #: src/screens/contacts.rs:307
-#, fuzzy
 msgid "nothing selected"
 msgstr "semmi nincs kijelölve"
 
 #: src/screens/contacts.rs:331
-#, fuzzy
 msgid "like VE3KPW-9"
 msgstr "pl. VE3KPW-9"
 
 #: src/screens/contacts.rs:342
-#, fuzzy
 msgid "delete one first"
 msgstr "előbb törölj egyet"
 
 #: src/screens/dtmf.rs:55
-#, fuzzy
 msgid "type digits first"
 msgstr "előbb számjegyeket"
 
 #: src/screens/dtmf.rs:76
-#, fuzzy
 msgid "all 16 are used"
 msgstr "mind a 16 foglalt"
 
 #: src/screens/dtmf.rs:182
-#, fuzzy
 msgid "OK opens one; # names it; * clears it."
 msgstr "OK megnyitja; # elnevezi; * törli."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/dtmf.rs:182
-#, fuzzy
 msgctxt "rm08"
 msgid "Push: open, # name, * clear"
 msgstr "Push: megnyit, # név, * töröl"
 
 #: src/screens/dtmf.rs:218
-#, fuzzy
 msgid "Hold 1-4 for A-D. Hold MENU keeps it as a memory."
 msgstr "Tartsd 1-4: A-D. Tartsd MENU: memóriába menti."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/dtmf.rs:218
-#, fuzzy
 msgctxt "rm08"
 msgid "Hold 1-4 for A-D. Hold Push or MENU: save it."
 msgstr "Tartsd 1-4: A-D. Tartsd Push vagy MENU: mentés."
 
 #: src/screens/entry.rs:569
-#, fuzzy
 msgid "0.15 to 64 MHz"
 msgstr "0.15-64 MHz"
 
 #: src/screens/entry.rs:590
-#, fuzzy
 msgid "10 kHz to 100 MHz"
 msgstr "10 kHz-100 MHz"
 
 #: src/screens/entry.rs:752
-#, fuzzy
 msgid "The point comes after 3 digits; * types it, * again enters (52*525*)."
 msgstr "A pont 3 számjegy után jön; * beírja, újabb * bevisz (52*525*)."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/entry.rs:752
-#, fuzzy
 msgctxt "xl"
 msgid "The point comes by itself; * types it, * again enters."
 msgstr "A pont magától jön; * beírja, újabb * bevisz."
 
 #: src/screens/entry.rs:753
-#, fuzzy
 msgid "Type the channel number, then OK."
 msgstr "Írd be a csatorna számát, majd OK."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:753
-#, fuzzy
 msgctxt "rm08"
 msgid "Type the channel number, then Push or MENU."
 msgstr "Írd be a csatorna számát, majd Push vagy MENU."
 
 #: src/screens/entry.rs:754
-#, fuzzy
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
 msgstr "Az átjátszó eltolása MHz-ben: 7*6 = 7.6. Fel: +, Le: -; OK megtartja."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:754
-#, fuzzy
 msgctxt "rm08"
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; Push or MENU keeps it."
 msgstr "Az átjátszó eltolása MHz-ben: 7*6 = 7.6. Fel: +, Le: -; Push vagy MENU megtartja."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/entry.rs:754
-#, fuzzy
 msgctxt "xl"
 msgid "In MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
 msgstr "MHz-ben: 7*6 = 7.6. Fel +, Le -; OK megtartja."
 
 #: src/screens/entry.rs:755
-#, fuzzy
 msgid "Transmit here whatever RX is on. OK or * keeps it; BACK keeps the old shift."
 msgstr "Itt adj, bármin is van az RX. OK vagy * megtartja; BACK a régi eltolást tartja."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:755
-#, fuzzy
 msgctxt "rm08"
 msgid "Transmit here whatever RX is on. Push, MENU or * keeps it; EXIT keeps the old shift."
 msgstr "Itt adj, bármin is van az RX. Push, MENU vagy * megtartja; EXIT a régi eltolást tartja."
 
 #: src/screens/entry.rs:756
-#, fuzzy
 msgid "* is the point, then * or OK keeps it. BACK deletes."
 msgstr "* a pont, majd * vagy OK megtartja. BACK töröl."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:756
-#, fuzzy
 msgctxt "rm08"
 msgid "* is the point, then *, Push or MENU keeps it. EXIT deletes."
 msgstr "* a pont, majd *, Push vagy MENU megtartja. EXIT töröl."
 
 #: src/screens/fm.rs:12
-#, fuzzy
 msgid "Tuning step: 50, 100 or 200 kHz."
 msgstr "Hangolási lépés: 50, 100 vagy 200 kHz."
 
 #: src/screens/fm.rs:13
-#, fuzzy
 msgid "Automatic gain, or a fixed gain."
 msgstr "Automatikus vagy fix erősítés."
 
 #: src/screens/fm.rs:14
-#, fuzzy
 msgid "Slots keep watching; one opening interrupts."
 msgstr "A slotok tovább figyelnek; egy nyitás megszakít."
 
 #: src/screens/fm.rs:15
-#, fuzzy
 msgid "End the broadcast after a time."
 msgstr "A rádióadás kikapcsolása egy idő után."
 
 #: src/screens/gps.rs:110
-#, fuzzy
 msgid "here"
 msgstr "itt"
 
 #: src/screens/gps.rs:114
-#, fuzzy
 msgid "can't mark here"
 msgstr "itt nem jelölhető"
 
 #: src/screens/groups.rs:86
-#, fuzzy
 msgid "Plain log on the cable at power on."
 msgstr "Egyszerű napló a kábelen bekapcsoláskor."
 
 #: src/screens/groups.rs:153
-#, fuzzy
 msgid "Which slots are heard besides the active one."
 msgstr "Mely slotok hallhatók az aktív mellett."
 
@@ -858,7 +711,6 @@ msgid "When a stopped scan moves on."
 msgstr "Mikor folytatódik a megállt pásztázás."
 
 #: src/screens/groups.rs:155
-#, fuzzy
 msgid "Look at the priority channels."
 msgstr "Prioritási csatornák figyelése."
 
@@ -873,7 +725,6 @@ msgid "Frequencies * skipped in this scan."
 msgstr "*-gal kihagyott frekvenciák ebben a pásztázásban."
 
 #: src/screens/groups.rs:158
-#, fuzzy
 msgid "VHF and UHF at once. Pauses Watch; more battery."
 msgstr "VHF és UHF egyszerre. Szünetelteti a figyelést; több fogyasztás."
 
@@ -883,12 +734,10 @@ msgid "Pause time, direction, scan inputs, return to."
 msgstr "Várakozás, irány, pásztázási bemenetek, visszatérés."
 
 #: src/screens/groups.rs:162
-#, fuzzy
 msgid "Zones, all channels, nearby, recent."
 msgstr "Zónák, minden csatorna, közeli, legutóbbi."
 
 #: src/screens/groups.rs:163
-#, fuzzy
 msgid "Frequency, shift, tone, name."
 msgstr "Frekvencia, eltolás, hang, név."
 
@@ -898,12 +747,10 @@ msgid "Name, scan options, priority channels."
 msgstr "Név, pásztázási opciók, prioritási csatornák."
 
 #: src/screens/groups.rs:165
-#, fuzzy
 msgid "Name, number or frequency on home."
 msgstr "Név, szám vagy frekvencia a főképernyőn."
 
 #: src/screens/groups.rs:166
-#, fuzzy
 msgid "Channels this near to you, nearest first (GPS or 0 6 9)."
 msgstr "Ilyen közeli csatornák, legközelebbi elöl (GPS vagy 0 6 9)."
 
@@ -918,323 +765,260 @@ msgid "Bars, step, speed, trigger, waterfall."
 msgstr "Oszlopok, lépés, sebesség, trigger, vízesés."
 
 #: src/screens/groups.rs:171
-#, fuzzy
 msgid "Find a nearby transmitter's frequency."
 msgstr "Közeli adó frekvenciájának keresése."
 
 #: src/screens/groups.rs:172
-#, fuzzy
 msgid "Below 64 MHz. Everything else pauses."
 msgstr "64 MHz alatt. Minden más szünetel."
 
 #: src/screens/groups.rs:173
-#, fuzzy
 msgid "Repeat one slot's band on another's."
 msgstr "Egy slot sávjának ismétlése egy másikon."
 
 #: src/screens/groups.rs:174
-#, fuzzy
 msgid "Find the CTCSS or DCS in use."
 msgstr "A használt CTCSS vagy DCS keresése."
 
 #: src/screens/groups.rs:175
-#, fuzzy
 msgid "Passes, pointing and Doppler for FM satellites."
 msgstr "Áthaladások, irányzás és Doppler FM műholdakhoz."
 
 #: src/screens/groups.rs:176
-#, fuzzy
 msgid "Receive and send pictures."
 msgstr "Képek vétele és küldése."
 
 #: src/screens/groups.rs:177
-#, fuzzy
 msgid "Aircraft data messages (on trial)."
 msgstr "Repülőgépek adatüzenetei (próba)."
 
 #: src/screens/groups.rs:181
-#, fuzzy
 msgid "Every decode and alert."
 msgstr "Minden dekódolás és riasztás."
 
 #: src/screens/groups.rs:182
-#, fuzzy
 msgid "Pager frequency and capcode filter."
 msgstr "Pager frekvencia és capcode szűrő."
 
 #: src/screens/groups.rs:183
-#, fuzzy
 msgid "DTMF digits heard, on the slot's card."
 msgstr "Hallott DTMF számjegyek, a slot kártyáján."
 
 #: src/screens/groups.rs:184
-#, fuzzy
 msgid "A 3 s toast for each decode."
 msgstr "3 mp-es értesítés minden dekódolásról."
 
 #: src/screens/groups.rs:185
-#, fuzzy
 msgid "SAME and your location codes."
 msgstr "SAME és a helyed kódjai."
 
 #: src/screens/groups.rs:186
-#, fuzzy
 msgid "A repeater's Morse ID on the card. Uses more battery."
 msgstr "Az átjátszó Morse ID-je a kártyán. Több fogyasztás."
 
 #: src/screens/groups.rs:187
-#, fuzzy
 msgid "The signal level, big, with its peak and history."
 msgstr "A jelszint, nagyban, csúccsal és előzménnyel."
 
 #: src/screens/groups.rs:188
-#, fuzzy
 msgid "APRS messages to you: a card over home, or a 3 s toast."
 msgstr "Neked szóló APRS üzenetek: kártya a főképernyőn vagy 3 mp-es értesítés."
 
 #: src/screens/groups.rs:191
-#, fuzzy
 msgid "Stations heard, newest first."
 msgstr "Hallott állomások, legújabb elöl."
 
 #: src/screens/groups.rs:192
-#, fuzzy
 msgid "Messages sent to you and by you."
 msgstr "Neked és általad küldött üzenetek."
 
 #: src/screens/groups.rs:193
-#, fuzzy
 msgid "Off, Tracker (beacons only), On, KISS or Pager."
 msgstr "Ki, Tracker (csak beacon), Be, KISS vagy Pager."
 
 #: src/screens/groups.rs:194
-#, fuzzy
 msgid "OK types it; # the region's."
 msgstr "OK beírja; # a régióé."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:194
-#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU types it; # the region's."
 msgstr "Push vagy MENU beírja; # a régióé."
 
 #: src/screens/groups.rs:195
-#, fuzzy
 msgid "SSID, symbol, comment, position."
 msgstr "SSID, szimbólum, megjegyzés, pozíció."
 
 #: src/screens/groups.rs:196
-#, fuzzy
 msgid "When to beacon: manual, timed, smart."
 msgstr "Mikor legyen beacon: kézi, időzített, smart."
 
 #: src/screens/groups.rs:197
-#, fuzzy
 msgid "Relay others' packets."
 msgstr "Csomagok továbbítása."
 
 #: src/screens/groups.rs:199
-#, fuzzy
 msgid "Where 0 5 3's KISS goes: cable or Bluetooth."
 msgstr "Hová megy a 0 5 3 KISS-e: kábel vagy Bluetooth."
 
 #: src/screens/groups.rs:200
-#, fuzzy
 msgid "Path, TX delay and level, FX.25."
 msgstr "Útvonal, TX késleltetés és szint, FX.25."
 
 #: src/screens/groups.rs:203
-#, fuzzy
 msgid "Off, Auto (when needed) or On."
 msgstr "Ki, Auto (ha kell) vagy Be."
 
 #: src/screens/groups.rs:204
-#, fuzzy
 msgid "Fix, satellites, position, grid."
 msgstr "Fix, műholdak, pozíció, lokátor."
 
 #: src/screens/groups.rs:205
-#, fuzzy
 msgid "Decimal, DDM, DMS or grid square."
 msgstr "Decimális, DDM, DMS vagy lokátor."
 
 #: src/screens/groups.rs:206
-#, fuzzy
 msgid "Distance, altitude and speed units."
 msgstr "Távolság, magasság és sebesség mértékegységei."
 
 #: src/screens/groups.rs:207
-#, fuzzy
 msgid "The clock's offset from UTC."
 msgstr "Az óra eltérése az UTC-től."
 
 #: src/screens/groups.rs:208
-#, fuzzy
 msgid "12 or 24 h, from GPS; OK sets it by hand."
 msgstr "12 vagy 24 h, GPS-ről; OK kézzel állítja."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:208
-#, fuzzy
 msgctxt "rm08"
 msgid "12 or 24 h, from GPS; Push or MENU sets it by hand."
 msgstr "12 vagy 24 h, GPS-ről; Push vagy MENU kézzel állítja."
 
 #: src/screens/groups.rs:209
-#, fuzzy
 msgid "Marked places; go to one."
 msgstr "Jelölt helyek; ugrás egyre."
 
 #: src/screens/groups.rs:210
-#, fuzzy
 msgid "GPS off while receiving, transmitting or both."
 msgstr "GPS ki vétel, adás vagy mindkettő alatt."
 
 #: src/screens/groups.rs:211
-#, fuzzy
 msgid "Used when there is no fix."
 msgstr "Akkor használja, ha nincs fix."
 
 #: src/screens/groups.rs:214
-#, fuzzy
 msgid "Dark, daylight, night red, cyberpunk or colour."
 msgstr "Sötét, nappali, éjszakai vörös, cyberpunk vagy színes."
 
 #: src/screens/groups.rs:215
-#, fuzzy
 msgid "What home shows."
 msgstr "Főképernyő tartalma."
 
 #: src/screens/groups.rs:216
-#, fuzzy
 msgid "S-meter, power-on message, boot screen, airband 8.33 kHz names."
 msgstr "S-mérő, bekapcsolási üzenet, indítóképernyő, 8.33 kHz-es légisáv nevek."
 
 #: src/screens/groups.rs:217
-#, fuzzy
 msgid "Timeout, brightness, wake, dim."
 msgstr "Időkorlát, fényerő, ébresztés, halványítás."
 
 #: src/screens/groups.rs:218
-#, fuzzy
 msgid "Key beep, volume, alert tones."
 msgstr "Gombhang, hangerő, riasztási hangok."
 
 #: src/screens/groups.rs:219
-#, fuzzy
 msgid "And a flash while the screen is dark."
 msgstr "És villanás, amíg a képernyő sötét."
 
 #: src/screens/groups.rs:220
-#, fuzzy
 msgid "Battery Save, Low Power Mode."
 msgstr "Akkukímélés, Alacsony fogyasztású mód."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:220
-#, fuzzy
 msgctxt "rm08"
 msgid "None here: it runs on its supply."
 msgstr "Itt nincs: tápról működik."
 
 #: src/screens/groups.rs:221
-#, fuzzy
 msgid "Off after a time without key or signal."
 msgstr "Kikapcsol egy idő után gomb vagy jel nélkül."
 
 #: src/screens/groups.rs:222
-#, fuzzy
 msgid "An idle menu returns home."
 msgstr "Tétlen menü a főképernyőre lép."
 
 #: src/screens/groups.rs:225
-#, fuzzy
 msgid "Transmit stops after this; a beep says so."
 msgstr "Ezután az adás leáll; hangjelzés jelzi."
 
 #: src/screens/groups.rs:226
-#, fuzzy
 msgid "Voice-operated transmit."
 msgstr "Hangvezérelt adás."
 
 #: src/screens/groups.rs:227
-#, fuzzy
 msgid "The radio's mic and a speaker mic, each its own."
 msgstr "A rádió mikrofonja és a hangszórós mikrofon, külön-külön."
 
 #: src/screens/groups.rs:228
-#, fuzzy
 msgid "A short tone as you let go of PTT."
 msgstr "Rövid hang a PTT elengedésekor."
 
 #: src/screens/groups.rs:229
-#, fuzzy
 msgid "Dialer, memories, timing."
 msgstr "Tárcsázó, memóriák, időzítés."
 
 #: src/screens/groups.rs:230
-#, fuzzy
 msgid "Your callsign, and CW ID."
 msgstr "A hívójeled és a CW ID."
 
 #: src/screens/groups.rs:231
-#, fuzzy
 msgid "For new channels and the VFO."
 msgstr "Új csatornákhoz és a VFO-hoz."
 
 #: src/screens/groups.rs:232
-#, fuzzy
 msgid "Subtone level, tail, Extend TX, Dry TX, audio filters."
 msgstr "Alhang szint, farok, Extend TX, Dry TX, hangszűrők."
 
 #: src/screens/groups.rs:235
-#, fuzzy
 msgid "Auto lock, key test, shortcuts, PTT B."
 msgstr "Automatikus zár, gombteszt, gyorsgombok, PTT B."
 
 #: src/screens/groups.rs:236
-#, fuzzy
 msgid "Bluetooth, link status, cable port."
 msgstr "Bluetooth, kapcsolat állapota, kábelport."
 
 #: src/screens/groups.rs:237
-#, fuzzy
 msgid "PIN lock, channel-only mode, PIN."
 msgstr "PIN zár, csak csatorna mód, PIN."
 
 #: src/screens/groups.rs:238
-#, fuzzy
 msgid "Your amateur bands and defaults."
 msgstr "Az amatőr sávjaid és alapértékek."
 
 #: src/screens/groups.rs:239
-#, fuzzy
 msgid "Decided by the chip as stock, or in software."
 msgstr "A chip dönt, mint gyárilag, vagy a szoftver."
 
 #: src/screens/groups.rs:240
-#, fuzzy
 msgid "USB, LSB and CW in HF mode."
 msgstr "USB, LSB és CW HF módban."
 
 #: src/screens/groups.rs:241
-#, fuzzy
 msgid "Run setup again, reset settings."
 msgstr "Beállítás újra, beállítások visszaállítása."
 
 #: src/screens/groups.rs:242
-#, fuzzy
 msgid "Version, identity, checks, battery."
 msgstr "Verzió, azonosító, ellenőrzések, akku."
 
 #: src/screens/groups.rs:243
-#, fuzzy
 msgid "Squelch, calibration, terminal colour, MCU clock."
 msgstr "Zajzár, kalibráció, terminál színe, MCU órajel."
 
 #: src/screens/groups.rs:253
-#, fuzzy
 msgid "# on home pauses watch this long."
 msgstr "#: a figyelés szünetének hossza."
 
