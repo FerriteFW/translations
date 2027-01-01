@@ -1244,616 +1244,496 @@ msgid "Scan up or down."
 msgstr "Pásztázás fel vagy le."
 
 #: src/screens/groups.rs:255
-#, fuzzy
 msgid "Also a channel's TX frequency."
 msgstr "A csatorna TX frekvenciája is."
 
 #: src/screens/groups.rs:256
-#, fuzzy
 msgid "Where a stopped scan returns."
-msgstr "Hová tér vissza a megállt pásztázás."
+msgstr "Hová tér vissza a megállt szkennelés."
 
 #: src/screens/groups.rs:259
-#, fuzzy
 msgid "Tuning step."
-msgstr "Hangolási lépés."
+msgstr "Hangolási lépésköz."
 
 #: src/screens/groups.rs:260
-#, fuzzy
 msgid "Auto, or a fixed gain: 1 the most, 10 the least."
 msgstr "Auto vagy fix erősítés: 1 a legtöbb, 10 a legkevesebb."
 
 #: src/screens/groups.rs:261
-#, fuzzy
 msgid "A slot opening interrupts the broadcast."
 msgstr "Egy slot nyitása megszakítja a rádiót."
 
 #: src/screens/groups.rs:265
-#, fuzzy
 msgid "Bars across; span is bars x step."
 msgstr "Oszlopok vízszintesen; sáv = oszlopok x lépés."
 
 #: src/screens/groups.rs:266
-#, fuzzy
 msgid "Distance between bars."
 msgstr "Oszlopok távolsága."
 
 #: src/screens/groups.rs:267
-#, fuzzy
 msgid "Time on each point."
 msgstr "Idő minden ponton."
 
 #: src/screens/groups.rs:268
-#, fuzzy
 msgid "Over the line: monitor or log."
 msgstr "A vonal felett: hallgatás vagy naplózás."
 
 #: src/screens/groups.rs:269
-#, fuzzy
 msgid "History under the scope."
 msgstr "Előzmény a spektrum alatt."
 
 #: src/screens/groups.rs:270
-#, fuzzy
 msgid "Sweep around the active slot. Home: hold 1."
 msgstr "Söprés az aktív slot körül. Főképernyő: tartsd 1."
 
 #: src/screens/groups.rs:273
-#, fuzzy
 msgid "Pages heard, newest first."
 msgstr "Hallott hívások, legújabb elöl."
 
 #: src/screens/groups.rs:274
-#, fuzzy
 msgid "Pager mode: takes slot C from APRS."
 msgstr "Pager mód: elveszi a C slotot az APRS-től."
 
 #: src/screens/groups.rs:275
-#, fuzzy
 msgid "The pager channel, any baud; OK types it."
 msgstr "A pager csatorna, bármilyen baud; OK beírja."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:275
-#, fuzzy
 msgctxt "rm08"
 msgid "The pager channel, any baud; Push or MENU types it."
 msgstr "A pager csatorna, bármilyen baud; Push vagy MENU beírja."
 
 #: src/screens/groups.rs:276
-#, fuzzy
 msgid "Only this capcode: OK types it, # clears it."
 msgstr "Csak ez a capcode: OK beírja, # törli."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:276
-#, fuzzy
 msgctxt "rm08"
 msgid "Only this capcode: Push or MENU types it, # clears it."
 msgstr "Csak ez a capcode: Push vagy MENU beírja, # törli."
 
 #: src/screens/groups.rs:277
-#, fuzzy
 msgid "The channel's baud: ham paging is 1200."
 msgstr "A csatorna baudja: amatőr pager 1200."
 
 #: src/screens/groups.rs:278
-#, fuzzy
 msgid "Only pages from capcodes with a name."
 msgstr "Csak névvel bíró capcode-ok hívásai."
 
 #: src/screens/groups.rs:281
-#, fuzzy
 msgid "Decode weather alerts."
 msgstr "Időjárási riasztások vétele."
 
 #: src/screens/groups.rs:282
-#, fuzzy
 msgid "Up to 8 FIPS or CLC codes."
 msgstr "Max. 8 FIPS vagy CLC kód."
 
 #: src/screens/groups.rs:285
-#, fuzzy
 msgid "0-15 after your callsign."
 msgstr "0-15 a hívójeled után."
 
 #: src/screens/groups.rs:286
-#, fuzzy
 msgid "Your map symbol."
 msgstr "A térképszimbólumod."
 
 #: src/screens/groups.rs:287
-#, fuzzy
 msgid "Up to 40 characters."
 msgstr "Max. 40 karakter."
 
 #: src/screens/groups.rs:288
-#, fuzzy
 msgid "GPS, or always the fixed position."
 msgstr "GPS vagy mindig a fix pozíció."
 
 #: src/screens/groups.rs:289
-#, fuzzy
 msgid "Used without GPS."
 msgstr "GPS nélkül használt."
 
 #: src/screens/groups.rs:290
-#, fuzzy
 msgid "Digits dropped from your position."
 msgstr "A pozícióból elhagyott számjegyek."
 
 #: src/screens/groups.rs:291
-#, fuzzy
 msgid "Short beacons with a status."
 msgstr "Rövid beaconok státusszal."
 
 #: src/screens/groups.rs:294
-#, fuzzy
 msgid "Manual, timed or smart."
 msgstr "Kézi, időzített vagy smart."
 
 #: src/screens/groups.rs:295
-#, fuzzy
 msgid "Beacon after you talk."
 msgstr "Beacon beszéd után."
 
 #: src/screens/groups.rs:296
-#, fuzzy
 msgid "Beacon and message power."
 msgstr "Beacon és üzenet teljesítmény."
 
 #: src/screens/groups.rs:297
-#, fuzzy
 msgid "Battery, temperature, power in the comment."
 msgstr "Akku, hőmérséklet, teljesítmény a megjegyzésben."
 
 #: src/screens/groups.rs:298
-#, fuzzy
 msgid "How often timed beacons carry your beacon text."
 msgstr "Az időzített beaconok milyen gyakran viszik a szövegedet."
 
 #: src/screens/groups.rs:299
-#, fuzzy
 msgid "Walking, cycling, driving or your own speeds. OK opens it."
 msgstr "Gyalog, kerékpár, autó vagy saját sebességek. OK megnyitja."
 
 #: src/screens/groups.rs:303
-#, fuzzy
 msgid "WIDE1-1, and your call if chosen."
 msgstr "WIDE1-1, és a hívójeled, ha választod."
 
 #: src/screens/groups.rs:304
-#, fuzzy
 msgid "Delay before relaying, 0-5 s."
 msgstr "Késleltetés továbbítás előtt, 0-5 s."
 
 #: src/screens/groups.rs:307
-#, fuzzy
 msgid "The digipeater path; most use WIDE1-1,WIDE2-1."
 msgstr "A digipeater útvonal; a legtöbben WIDE1-1,WIDE2-1."
 
 #: src/screens/groups.rs:308
-#, fuzzy
 msgid "Your own path, like WIDE2-2: OK types it."
 msgstr "Saját útvonal, pl. WIDE2-2: OK beírja."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:308
-#, fuzzy
 msgctxt "rm08"
 msgid "Your own path, like WIDE2-2: Push or MENU types it."
 msgstr "Saját útvonal, pl. WIDE2-2: Push vagy MENU beírja."
 
 #: src/screens/groups.rs:309
-#, fuzzy
 msgid "Carrier before data."
 msgstr "Vivő az adatok előtt."
 
 #: src/screens/groups.rs:310
-#, fuzzy
 msgid "How wide your packets swing; power is 0 5 6 3."
 msgstr "Csomagjaid deviációja; teljesítmény: 0 5 6 3."
 
 #: src/screens/groups.rs:311
-#, fuzzy
 msgid "Error correction on what you send."
 msgstr "Hibajavítás az adásra."
 
 #: src/screens/groups.rs:312
-#, fuzzy
 msgid "Mute packets and pages on the speaker."
 msgstr "Csomagok és hívások némítása a hangszórón."
 
 #: src/screens/groups.rs:313
-#, fuzzy
 msgid "Who gets more time when A or B shares C's VHF chip."
 msgstr "Ki kap több időt, ha A vagy B osztozik C VHF chipjén."
 
 #: src/screens/groups.rs:314
-#, fuzzy
 msgid "Logs packets that failed to decode, with a likely sender."
 msgstr "Naplózza a sikertelenül dekódolt csomagokat, valószínű feladóval."
 
 #: src/screens/groups.rs:315
-#, fuzzy
 msgid "Replies while you're away. OK opens it: who, when and what."
 msgstr "Válaszok, amíg távol vagy. OK megnyitja: kinek, mikor, mit."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:315
-#, fuzzy
 msgctxt "rm08"
 msgid "Replies while you're away. Push opens it: who, when and what."
 msgstr "Válaszok, amíg távol vagy. Push megnyitja: kinek, mikor, mit."
 
 #: src/screens/groups.rs:320
-#, fuzzy
 msgid "The Colour theme's colour: Phosphor green, Amber, Ice, Neon and six more."
 msgstr "A Színes téma színe: foszforzöld, borostyán, jég, neon és még hat."
 
 #: src/screens/groups.rs:323
-#, fuzzy
 msgid "Bars or dBm."
 msgstr "Oszlop vagy dBm."
 
 #: src/screens/groups.rs:324
-#, fuzzy
 msgid "Off, callsign or text."
 msgstr "Ki, hívójel vagy szöveg."
 
 #: src/screens/groups.rs:325
-#, fuzzy
 msgid "Logo, the owner card, or your picture after the logo."
 msgstr "Logó, tulajdonos kártya, vagy a képed a logó után."
 
 #: src/screens/groups.rs:326
-#, fuzzy
 msgid "How long your picture shows; any key skips it."
 msgstr "Meddig látszik a képed; bármely gomb átugorja."
 
 #: src/screens/groups.rs:327
-#, fuzzy
 msgid "8.33 kHz airband as ICAO name 118.010 or frequency 118.008."
 msgstr "8.33 kHz-es légisáv ICAO névként (118.010) vagy frekvenciaként (118.008)."
 
 #: src/screens/groups.rs:330
-#, fuzzy
 msgid "Backlight off after this."
 msgstr "Háttérfény ki ezután."
 
 #: src/screens/groups.rs:331
-#, fuzzy
 msgid "1-10; night red keeps its own."
 msgstr "1-10; az éjszakai vörösnek saját van."
 
 #: src/screens/groups.rs:332
-#, fuzzy
 msgid "Light up while transmitting."
 msgstr "Világít adás közben."
 
 #: src/screens/groups.rs:333
-#, fuzzy
 msgid "What wakes the screen."
 msgstr "Mi ébreszti a képernyőt."
 
 #: src/screens/groups.rs:334
-#, fuzzy
 msgid "Off, with the screen, on key press, always."
 msgstr "Ki, a képernyővel, gombnyomásra, mindig."
 
 #: src/screens/groups.rs:335
-#, fuzzy
 msgid "At the timeout the screen dims instead of going dark."
 msgstr "Időkorlátnál a képernyő elhalványul, nem sötétedik el."
 
 #: src/screens/groups.rs:336
-#, fuzzy
 msgid "With Dim on: how long dimmed before the screen goes dark."
 msgstr "Halványítással: meddig halvány, mielőtt elsötétül."
 
 #: src/screens/groups.rs:339
-#, fuzzy
 msgid "Beep on key presses."
 msgstr "Hangjelzés gombnyomáskor."
 
 #: src/screens/groups.rs:340
-#, fuzzy
 msgid "Low, mid, high or max."
 msgstr "Halk, közepes, hangos, max."
 
 #: src/screens/groups.rs:341
-#, fuzzy
 msgid "Tones for alerts."
 msgstr "Riasztási hangok."
 
 #: src/screens/groups.rs:342
-#, fuzzy
 msgid "A tone on reaching a waypoint."
 msgstr "Hang útpont elérésekor."
 
 #: src/screens/groups.rs:343
-#, fuzzy
 msgid "Sound for a message to you."
 msgstr "Hang a neked szóló üzenethez."
 
 #: src/screens/groups.rs:344
-#, fuzzy
 msgid "How loud the message sound is."
 msgstr "Az üzenethang hangereje."
 
 #: src/screens/groups.rs:345
-#, fuzzy
 msgid "Tones on your speaker as you key up; never sent."
-msgstr "Hangok a hangszóródon adáskor; sosem adja ki."
+msgstr "Hangok a hangszóródon adáskor; sosem küldi."
 
 #: src/screens/groups.rs:346
-#, fuzzy
 msgid "Talk permit, relative to Beep volume, about 6 dB a step."
 msgstr "Beszédengedély, a gombhang hangerejéhez képest, kb. 6 dB lépésenként."
 
 #: src/screens/groups.rs:347
-#, fuzzy
 msgid "Off: received FM isn't gated: less pumping, some more hiss."
 msgstr "Ki: a vett FM nincs kapuzva: kevesebb pumpálás, kicsit több zaj."
 
 #: src/screens/groups.rs:350
-#, fuzzy
 msgid "Receiver sleep: longer life, slower."
 msgstr "Vevő alvás: hosszabb üzemidő, lassabb."
 
 #: src/screens/groups.rs:351
-#, fuzzy
 msgid "One VFO, everything else off. SIDE1+SIDE2 hold: leave."
 msgstr "Egy VFO, minden más ki. SIDE1+SIDE2 tartva: kilépés."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:351
-#, fuzzy
 msgctxt "rm08"
 msgid "One VFO, everything else off. P1+P2 hold: leave."
 msgstr "Egy VFO, minden más ki. P1+P2 tartva: kilépés."
 
 #: src/screens/groups.rs:352
-#, fuzzy
 msgid "Auto turns it on below this battery."
 msgstr "Auto: ez alatti akkunál bekapcsol."
 
 #: src/screens/groups.rs:355
-#, fuzzy
 msgid "Transmit when you talk."
 msgstr "Adás, amikor beszélsz."
 
 #: src/screens/groups.rs:356
-#, fuzzy
 msgid "Higher needs a louder voice: 1 keys easiest."
 msgstr "Magasabb hangosabb beszédet kíván: 1 indul legkönnyebben."
 
 #: src/screens/groups.rs:357
-#, fuzzy
 msgid "Hang time after speech."
 msgstr "Tartási idő beszéd után."
 
 #: src/screens/groups.rs:361
-#, fuzzy
 msgid "1-12, higher is louder on air (10-12 for quiet mics)."
 msgstr "1-12, magasabb hangosabb adásban (10-12 halk mikrofonhoz)."
 
 #: src/screens/groups.rs:362
-#, fuzzy
 msgid "A speaker mic's own gain: 1-12, higher is louder."
 msgstr "A hangszórós mikrofon erősítése: 1-12, magasabb hangosabb."
 
 #: src/screens/groups.rs:365
-#, fuzzy
 msgid "Type and send DTMF."
 msgstr "DTMF beírása és küldése."
 
 #: src/screens/groups.rs:366
-#, fuzzy
 msgid "16 stored sequences."
 msgstr "16 tárolt sorozat."
 
 #: src/screens/groups.rs:367
-#, fuzzy
 msgid "Each tone and each gap."
 msgstr "Minden hang és minden szünet."
 
 #: src/screens/groups.rs:368
-#, fuzzy
 msgid "Hear the digits you send."
 msgstr "Halld a küldött számjegyeket."
 
 #: src/screens/groups.rs:369
-#, fuzzy
 msgid "Wait after key-up so a repeater opens."
 msgstr "Várakozás adás kezdetén, hogy az átjátszó kinyisson."
 
 #: src/screens/groups.rs:372
-#, fuzzy
 msgid "For APRS, CW ID, power-on message."
 msgstr "APRS-hez, CW ID-hez, bekapcsolási üzenethez."
 
 #: src/screens/groups.rs:373
-#, fuzzy
 msgid "Send your callsign in CW."
 msgstr "Hívójel küldése CW-ben."
 
 #: src/screens/groups.rs:376
-#, fuzzy
 msgid "CTCSS/DCS strength: raise for a deaf repeater."
 msgstr "CTCSS/DCS erősség: emeld süket átjátszóhoz."
 
 #: src/screens/groups.rs:377
-#, fuzzy
 msgid "Receive, transmit or both."
 msgstr "Vétel, adás vagy mindkettő."
 
 #: src/screens/groups.rs:378
-#, fuzzy
 msgid "55 Hz or a phase shift."
 msgstr "55 Hz vagy fázisfordítás."
 
 #: src/screens/groups.rs:379
-#, fuzzy
 msgid "Transmit beyond the amateur bands."
 msgstr "Adás az amatőr sávokon kívül."
 
 #: src/screens/groups.rs:380
-#, fuzzy
 msgid "Key with no RF out: bench tests."
 msgstr "Adás RF kimenet nélkül: asztali tesztek."
 
 #: src/screens/groups.rs:381
-#, fuzzy
 msgid "300 Hz cut on transmit. Off: more bass (not with a tone)."
 msgstr "300 Hz alatti vágás adáskor. Ki: több mély (hanggal nem)."
 
 #: src/screens/groups.rs:382
-#, fuzzy
 msgid "Treble lift on transmit, as FM expects. Off: flatter."
 msgstr "Magas kiemelés adáskor, ahogy az FM várja. Ki: laposabb."
 
 #: src/screens/groups.rs:383
-#, fuzzy
 msgid "300 Hz cut on receive. Off: more bass (not with a tone)."
 msgstr "300 Hz alatti vágás vételkor. Ki: több mély (hanggal nem)."
 
 #: src/screens/groups.rs:384
-#, fuzzy
 msgid "Treble cut on receive, as FM expects. Off: brighter."
 msgstr "Magas vágás vételkor, ahogy az FM várja. Ki: fényesebb."
 
 #: src/screens/groups.rs:387
-#, fuzzy
 msgid "Lock the keys after a time."
 msgstr "Gombzár egy idő után."
 
 #: src/screens/groups.rs:388
-#, fuzzy
 msgid "Each key's code, name and press."
 msgstr "Minden gomb kódja, neve és nyomása."
 
 #: src/screens/groups.rs:389
-#, fuzzy
 msgid "What holding each digit on home does."
 msgstr "Mit csinál a számjegyek tartása a főképernyőn."
 
 #: src/screens/groups.rs:390
-#, fuzzy
 msgid "Slot B transmits on slot B; Off does nothing."
 msgstr "A B slot a B sloton ad; Ki: semmit."
 
 #: src/screens/groups.rs:393
-#, fuzzy
 msgid "The Bluetooth link to Ferrite Console."
 msgstr "Bluetooth kapcsolat a Ferrite Console-lal."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:393
-#, fuzzy
 msgctxt "rm08"
 msgid "The Bluetooth module on or off (also 0 3 9 1)."
 msgstr "A Bluetooth modul be vagy ki (0 3 9 1 is)."
 
 #: src/screens/groups.rs:394
-#, fuzzy
 msgid "Cable and Bluetooth now."
 msgstr "Kábel és Bluetooth most."
 
 #: src/screens/groups.rs:395
-#, fuzzy
 msgid "Auto, link or terminal; KISS is 0 5 8."
 msgstr "Auto, kapcsolat vagy terminál; KISS: 0 5 8."
 
 #: src/screens/groups.rs:398
-#, fuzzy
 msgid "Ask for the PIN at power on, or unlock too."
 msgstr "PIN kérése bekapcsoláskor, vagy feloldáskor is."
 
 #: src/screens/groups.rs:399
-#, fuzzy
 msgid "Hide VFO and editing."
 msgstr "VFO és szerkesztés elrejtése."
 
 #: src/screens/groups.rs:400
-#, fuzzy
 msgid "Type a new PIN; the old one first."
 msgstr "Írj be új PIN-t; előbb a régit."
 
 #: src/screens/groups.rs:403
-#, fuzzy
 msgid "The first-boot questions."
 msgstr "Az első indítás kérdései."
 
 #: src/screens/groups.rs:404
-#, fuzzy
 msgid "Everything but calibration."
 msgstr "Mindent, kivéve a kalibrációt."
 
 #: src/screens/groups.rs:407
-#, fuzzy
 msgid "Thresholds per band."
 msgstr "Küszöbök sávonként."
 
 #: src/screens/groups.rs:408
-#, fuzzy
 msgid "The factory calibration, read only."
 msgstr "A gyári kalibráció, csak olvasható."
 
 #: src/screens/groups.rs:409
-#, fuzzy
 msgid "Fast only while needed, or always."
 msgstr "Gyors csak ha kell, vagy mindig."
 
 #: src/screens/groups.rs:515
-#, fuzzy
 msgid "KISS waits. Bluetooth is off: 0 9 2 1."
 msgstr "KISS vár. A Bluetooth ki: 0 9 2 1."
 
 #: src/screens/groups.rs:1787
-#, fuzzy
 msgid "with that number"
 msgstr "ezzel a számmal"
 
 #: src/screens/hf.rs:620
-#, fuzzy
 msgid "AM below 18 MHz only"
 msgstr "AM csak 18 MHz alatt"
 
 #: src/screens/hf.rs:714
-#, fuzzy
 msgid "Knob step: AM 1-10 kHz."
 msgstr "Tekerő lépés: AM 1-10 kHz."
 
 #: src/screens/hf.rs:715
-#, fuzzy
 msgid "The receiver's filter."
 msgstr "A vevő szűrője."
 
 #: src/screens/hf.rs:717
-#, fuzzy
 msgid "The last 10 frequencies. # clears."
 msgstr "Az utolsó 10 frekvencia. # töröl."
 
 #: src/screens/home/mod.rs:437
-#, fuzzy
 msgid "APRS, watch on"
 msgstr "APRS, figyelés be"
 
 #: src/screens/home/mod.rs:439
-#, fuzzy
 msgid "# pauses it"
 msgstr "# szünetelteti"
 
 #: src/screens/home/mod.rs:760
-#, fuzzy
 msgid "V/M: channel"
 msgstr "V/M: csatorna"
 
 #: src/ui/rm08/info.rs:82
-#, fuzzy
 msgid "Live: CPU is the share of the last 10 s the MCU was awake; RAM is the statics and the stack's peak since power-on; Clock is the MCU's speed now and its switches."
-msgstr "Élő: CPU az utolsó 10 s azon része, amikor az MCU ébren volt; RAM a statikus adatok és a verem csúcsa bekapcsolás óta; Órajel az MCU mostani sebessége és váltásai."
+msgstr "Élő: CPU az utolsó 10 mp azon része, amikor az MCU ébren volt; RAM a statikus adatok és a verem csúcsa bekapcsolás óta; Órajel az MCU mostani sebessége és váltásai."
 
 #: src/ui/rm08/info.rs:88
 #, fuzzy
