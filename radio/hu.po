@@ -15,9 +15,8 @@ msgid "slot C restored"
 msgstr "C slot visszaállítva"
 
 #: src/aprs.rs:1201
-#, fuzzy
 msgid "restored"
-msgstr "visszaállt"
+msgstr "visszaállítva"
 
 #: src/link.rs:1319
 #, fuzzy
@@ -50,9 +49,8 @@ msgid "zone: no such zone"
 msgstr "zóna: nincs ilyen zóna"
 
 #: src/link.rs:2222
-#, fuzzy
 msgid "mode or step out of range"
-msgstr "mód vagy lépés tartományon kívül"
+msgstr "mód vagy lépésköz tartományon kívül"
 
 #: src/link.rs:2245
 #, fuzzy
@@ -75,9 +73,8 @@ msgid "priority channel out of range"
 msgstr "prioritási csatorna tartományon kívül"
 
 #: src/link.rs:2297
-#, fuzzy
 msgid "start and end: 18 to 1300 MHz, end above start"
-msgstr "kezdet és vég: 18-1300 MHz, a vég a kezdet felett"
+msgstr "kezdet és vég: 18-1300 MHz, a vég nagyobb, mint a kezdet"
 
 #: src/link.rs:2300
 #, fuzzy
@@ -160,9 +157,8 @@ msgid "Low Power Mode: no scope (PWR-24.4)"
 msgstr "Alacsony fogy. mód: nincs spektrum (PWR-24.4)"
 
 #: src/link/scope.rs:93
-#, fuzzy
 msgid "a scan is running: stop the scan first"
-msgstr "pásztázás fut: előbb állítsd le"
+msgstr "szkennelés fut: előbb állítsd le"
 
 #: src/link/scope.rs:96
 #, fuzzy
@@ -180,9 +176,8 @@ msgid "centre: 18-630 or 756-1300 MHz"
 msgstr "közép: 18-630 vagy 756-1300 MHz"
 
 #: src/link/scope.rs:108
-#, fuzzy
 msgid "step: a tuning step from 5 kHz"
-msgstr "lépés: hangolási lépés 5 kHz-től"
+msgstr "lépésköz: hangolási lépésköz 5 kHz-től"
 
 #: src/link/scope.rs:112
 #, fuzzy
