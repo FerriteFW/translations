@@ -10,516 +10,416 @@ msgstr ""
 "X-Max-Bytes: 255\n"
 
 #: src/aprs.rs:936
-#, fuzzy
 msgid "slot C restored"
 msgstr "слот C восстановлен"
 
 #: src/aprs.rs:1201
-#, fuzzy
 msgid "restored"
-msgstr "восстановлено"
+msgstr "восстановлен"
 
 #: src/link.rs:1319
-#, fuzzy
 msgid "receive-only build: no transmit"
-msgstr "сборка только на приём: без TX"
+msgstr "Версия только для приёма: без TX"
 
 #: src/link.rs:1323
-#, fuzzy
 msgid "KISS on: one engine at a time"
-msgstr "KISS вкл.: один движок за раз"
+msgstr "KISS включён: один режим за раз"
 
 #: src/link.rs:1326
-#, fuzzy
 msgid "Hybrid mode off: subscribe to frames first"
 msgstr "Hybrid выкл.: сначала подпишитесь на кадры"
 
 #: src/link.rs:1331
-#, fuzzy
 msgid "Low Power Mode: nothing is sent"
-msgstr "Low Power Mode: ничего не передаётся"
+msgstr "Низкое потребление: нет отправки"
 
 #: src/link.rs:2209
-#, fuzzy
 msgid "name: printable ASCII only"
-msgstr "имя: только печатные ASCII"
+msgstr "Имя: только печатные символы ASCII"
 
 #: src/link.rs:2212
-#, fuzzy
 msgid "zone: no such zone"
-msgstr "зона: такой зоны нет"
+msgstr "Зона не найдена"
 
 #: src/link.rs:2222
-#, fuzzy
 msgid "mode or step out of range"
-msgstr "режим или шаг вне диапазона"
+msgstr "Неверный режим или шаг"
 
 #: src/link.rs:2245
-#, fuzzy
 msgid "position: latitude -90 to 90, longitude -180 to 180"
-msgstr "позиция: широта -90..90, долгота -180..180"
+msgstr "Координаты: широта -90..90, долгота -180..180"
 
 #: src/link.rs:2269
-#, fuzzy
 msgid "name: 1 to 16 printable characters"
-msgstr "имя: 1-16 печатных символов"
+msgstr "Имя: 1-16 печатных символов"
 
 #: src/link.rs:2271
-#, fuzzy
 msgid "resume out of range"
-msgstr "пауза скана вне диапазона"
+msgstr "Неверное возобновление"
 
 #: src/link.rs:2275
-#, fuzzy
 msgid "priority channel out of range"
-msgstr "приоритетный канал вне диапазона"
+msgstr "Неверный приоритетный канал"
 
 #: src/link.rs:2297
-#, fuzzy
 msgid "start and end: 18 to 1300 MHz, end above start"
-msgstr "начало и конец: 18-1300 МГц, конец выше начала"
+msgstr "Границы 18-1300 МГц. Конечная частота выше начальной"
 
 #: src/link.rs:2300
-#, fuzzy
 msgid "step or mode out of range"
-msgstr "шаг или режим вне диапазона"
+msgstr "Неверный шаг или режим"
 
 #: src/link.rs:2316
-#, fuzzy
 msgid "callsign: capitals, digits and -, 3 to 9"
-msgstr "позывной: заглавные, цифры и -, 3-9"
+msgstr "Позывной: 3-9 знаков (A-Z, 0-9 и дефис)"
 
 #: src/link.rs:2330
-#, fuzzy
 msgid "1016 contacts"
-msgstr "1016 контактов"
+msgstr "До 1016 контактов"
 
 #: src/link/lists.rs:201
-#, fuzzy
 msgid "quick message: up to 67 printable characters, no | ~ {"
-msgstr "быстрое сообщение: до 67 печатных символов, без | ~ {"
+msgstr "Шаблон сообщения: до 67 печатных знаков, без | ~ {"
 
 #: src/link/lists.rs:222
-#, fuzzy
 msgid "source: 0 marked, 1 APRS, 2 link, 3 grid"
-msgstr "источник: 0 метки, 1 APRS, 2 связь, 3 квадрат"
+msgstr "Источник: 0 метка, 1 APRS, 2 через порт, 3 локатор"
 
 #: src/link/lists.rs:225
-#, fuzzy
 msgid "2032 waypoints"
-msgstr "2032 точки"
+msgstr "До 2032 точек"
 
 #: src/link/lists.rs:240
-#, fuzzy
 msgid "symbols: 1 to 16 of 0-9 A-D * #"
-msgstr "символы: 1-16 из 0-9 A-D * #"
+msgstr "1-16 знаков из набора 0-9 A-D * #"
 
 #: src/link/lists.rs:241
-#, fuzzy
 msgid "name: up to 10 printable characters"
-msgstr "имя: до 10 печатных символов"
+msgstr "Имя: до 10 печатных символов"
 
 #: src/link/lists.rs:267
-#, fuzzy
 msgid "capcode: named already"
-msgstr "capcode: уже назван"
+msgstr "У capcode уже есть имя"
 
 #: src/link/lists.rs:283
-#, fuzzy
 msgid "48 skipped frequencies at most"
-msgstr "не более 48 пропущенных частот"
+msgstr "До 48 частот в списке пропусков"
 
 #: src/link/lists.rs:287
-#, fuzzy
 msgid "skip: within the range's start and end"
-msgstr "пропуск: между началом и концом диапазона"
+msgstr "Частота пропуска должна быть в диапазоне"
 
 #: src/link/lists.rs:290
-#, fuzzy
 msgid "skip: each frequency once"
-msgstr "пропуск: каждая частота один раз"
+msgstr "Частоты не должны повторяться"
 
 #: src/link/scope.rs:79
-#, fuzzy
 msgid "the scope is on the other port"
-msgstr "спектр открыт на другом порту"
+msgstr "Панорама открыта на другом порту"
 
 #: src/link/scope.rs:82
-#, fuzzy
 msgid "transmitting: no scope while keyed"
-msgstr "передача: нет спектра при TX"
+msgstr "При передаче панорама недоступна"
 
 #: src/link/scope.rs:85
-#, fuzzy
 msgid "channel-only mode: no scope (PIN-5)"
-msgstr "режим только каналов: нет спектра (PIN-5)"
+msgstr "Режим каналов: панорама недоступна (PIN-5)"
 
 #: src/link/scope.rs:90
-#, fuzzy
 msgid "Low Power Mode: no scope (PWR-24.4)"
-msgstr "Low Power Mode: нет спектра (PWR-24.4)"
+msgstr "Низкое потребление: нет панорамы (PWR-24.4)"
 
 #: src/link/scope.rs:93
-#, fuzzy
 msgid "a scan is running: stop the scan first"
-msgstr "идёт сканирование: сначала остановите"
+msgstr "Сначала остановите сканирование"
 
 #: src/link/scope.rs:96
-#, fuzzy
 msgid "another mode has the receiver: leave it first"
-msgstr "приёмник занят другим режимом: выйдите из него"
+msgstr "Приёмник занят. Выйдите из другого режима"
 
 #: src/link/scope.rs:100
-#, fuzzy
 msgid "the radio is in a menu: home first"
-msgstr "радио в меню: сначала на главный"
+msgstr "Закройте меню и вернитесь на главный экран"
 
 #: src/link/scope.rs:103
-#, fuzzy
 msgid "centre: 18-630 or 756-1300 MHz"
-msgstr "центр: 18-630 или 756-1300 МГц"
+msgstr "Центр: 18-630 или 756-1300 МГц"
 
 #: src/link/scope.rs:108
-#, fuzzy
 msgid "step: a tuning step from 5 kHz"
-msgstr "шаг: шаг настройки от 5 кГц"
+msgstr "Шаг настройки от 5 кГц"
 
 #: src/link/scope.rs:112
-#, fuzzy
 msgid "bars: 30, 60, 120 or 240"
-msgstr "полосы: 30, 60, 120 или 240"
+msgstr "Столбцы: 30, 60, 120 или 240"
 
 #: src/link/scope.rs:140
-#, fuzzy
 msgid "opened over the link"
-msgstr "открыто по связи"
+msgstr "Открыта через порт связи"
 
 #: src/link/sub.rs:180
-#, fuzzy
 msgid "Hybrid mode is on the other port"
-msgstr "Hybrid на другом порту"
+msgstr "Режим Hybrid на другом порту"
 
 #: src/link/sub.rs:724
-#, fuzzy
 msgid "No callsign: MENU 0 8 6 1"
 msgstr "Нет позывного: MENU 0 8 6 1"
 
 #: src/link/sub.rs:727
-#, fuzzy
 msgid "Callsign over 6: APRS can't carry it"
-msgstr "Позывной длиннее 6: APRS не передаст"
+msgstr "В APRS позывной не длиннее 6 знаков"
 
 #: src/link/sub.rs:734
-#, fuzzy
 msgid "to: 1-9 capitals, digits and -"
-msgstr "кому: 1-9 заглавных, цифр и -"
+msgstr "Кому: 1-9 знаков (A-Z, 0-9 и дефис)"
 
 #: src/link/sub.rs:737
-#, fuzzy
 msgid "message: 1-67 printable characters, no | ~ {"
-msgstr "сообщение: 1-67 печатных символов, без | ~ {"
+msgstr "Сообщение: 1-67 печатных знаков, без | ~ {"
 
 #: src/link/sub.rs:854
-#, fuzzy
 msgid "custom path: one or two entries like WIDE2-2"
-msgstr "свой путь: одна или две записи, напр. WIDE2-2"
+msgstr "Свой путь: одна или две записи, напр. WIDE2-2"
 
 #: src/link/sub.rs:867
-#, fuzzy
 msgid "message sound or symbol out of range"
-msgstr "звук сообщения или символ вне диапазона"
+msgstr "Неверный звук сообщения или символ APRS"
 
 #: src/link/sub.rs:870
-#, fuzzy
 msgid "TX delay: 10-100 (in 10 ms); Deviation: 0-2"
-msgstr "TX delay: 10-100 (по 10 мс); девиация: 0-2"
+msgstr "Задержка TX: 10-100 (по 10 мс); девиация: 0-2"
 
 #: src/link/sub.rs:873
-#, fuzzy
 msgid "comment: up to 40 characters"
-msgstr "комментарий: до 40 символов"
+msgstr "Комментарий: до 40 символов"
 
 #: src/link/sub.rs:876
-#, fuzzy
 msgid "ambiguity, Mic-E or telemetry out of range"
-msgstr "неточность, Mic-E или телеметрия вне диапазона"
+msgstr "Неверная точность координат, Mic-E или телеметрия"
 
 #: src/link/sub.rs:887
-#, fuzzy
 msgid "smart beaconing: preset 0-3; each value in range, the slow speed under the fast"
-msgstr "smart beaconing: пресет 0-3; значения в диапазоне, медленная скорость ниже быстрой"
+msgstr "Адаптивный маяк: профиль 0-3; все значения в допустимых пределах, нижний порог скорости ниже верхнего"
 
 #: src/link/sub.rs:895
-#, fuzzy
 msgid "message retries: 0-4"
-msgstr "повторы сообщений: 0-4"
+msgstr "Повторы сообщений: 0-4"
 
 #: src/link/sub.rs:901
-#, fuzzy
 msgid "text rate: 0-3 (all, every 2nd, 4th or 8th)"
-msgstr "частота текста: 0-3 (все, каждый 2-й, 4-й или 8-й)"
+msgstr "Текст в маяках: 0-3 (во всех, каждом 2-м, 4-м или 8-м)"
 
 #: src/link/sub.rs:914
-#, fuzzy
 msgid "auto reply: on/off and a delay of 0-3"
-msgstr "автоответ: вкл/выкл и задержка 0-3"
+msgstr "Автоответ: вкл./выкл., задержка 0-3"
 
 #: src/link/sub.rs:917
-#, fuzzy
 msgid "auto reply to: capitals, digits, - and *, up to 9"
-msgstr "автоответ кому: заглавные, цифры, - и *, до 9"
+msgstr "Кому автоответ: до 9 знаков (A-Z, 0-9, дефис и *)"
 
 #: src/link/sub.rs:920
-#, fuzzy
 msgid "auto reply: up to 45 printable characters"
-msgstr "автоответ: до 45 печатных символов"
+msgstr "Автоответ: до 45 печатных символов"
 
 #: src/link/sub.rs:932
-#, fuzzy
 msgid "frequency: APRS takes 64-300 or 430-440 MHz"
-msgstr "частота: APRS — 64-300 или 430-440 МГц"
+msgstr "Частота APRS: 64-300 или 430-440 МГц"
 
 #: src/link/sub.rs:939
-#, fuzzy
 msgid "beacon mode out of range"
-msgstr "режим маяка вне диапазона"
+msgstr "Неверный режим маяка"
 
 #: src/link/sub.rs:942
-#, fuzzy
 msgid "power or beacon after voice out of range"
-msgstr "мощность или маяк после голоса вне диапазона"
+msgstr "Неверная мощность или маяк после голосового TX"
 
 #: src/link/sub.rs:945
-#, fuzzy
 msgid "path: none, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS, or custom once set"
-msgstr "путь: нет, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS или свой, если задан"
+msgstr "Путь: нет, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS или свой, если задан"
 
 #: src/link/sub.rs:948
-#, fuzzy
 msgid "digipeater out of range"
-msgstr "дигипитер вне диапазона"
+msgstr "Неверная настройка дигипитера"
 
 #: src/link/sub.rs:951
-#, fuzzy
 msgid "SSID: 0-15"
 msgstr "SSID: 0-15"
 
 #: src/link/sub.rs:954
-#, fuzzy
 msgid "FX.25: 0 (off), 16, 32 or 64 check bytes"
-msgstr "FX.25: 0 (выкл), 16, 32 или 64 проверочных байта"
+msgstr "FX.25: 0 (выкл.), 16, 32 или 64 проверочных байта"
 
 #: src/local.rs:213
-#, fuzzy
 msgid "no position"
-msgstr "нет позиции"
+msgstr "Нет координат"
 
 #: src/local.rs:215
-#, fuzzy
 msgid "no channels in range"
-msgstr "нет каналов в диапазоне"
+msgstr "Поблизости нет каналов"
 
 #: src/screens/advanced.rs:46
-#, fuzzy
 msgid "Watch, resume, priority, ranges, skips."
-msgstr "Watch, возобновление, приоритет, диапазоны, пропуски."
+msgstr "Контроль слотов, возобн., приор., диапазоны, пропуски."
 
 #: src/screens/advanced.rs:47
-#, fuzzy
 msgid "Browse channels and zones, add a repeater."
-msgstr "Каналы и зоны, добавить ретранслятор."
+msgstr "Каналы, зоны, добавление ретранслятора."
 
 #: src/screens/advanced.rs:48
-#, fuzzy
 msgid "FM, scope, counter, HF, crossband, tones, ACARS."
-msgstr "FM, спектр, частотомер, КВ, кроссбэнд, тоны, ACARS."
+msgstr "FM, панорама, частотомер, КВ, кроссбенд, тоны, ACARS."
 
 #: src/screens/advanced.rs:49
-#, fuzzy
 msgid "Event log, pagers, DTMF, weather alerts."
-msgstr "Журнал, пейджеры, DTMF, погодные оповещения."
+msgstr "Журнал, пейджеры, DTMF, метеооповещения."
 
 #: src/screens/advanced.rs:50
-#, fuzzy
 msgid "Heard, messages, beacons, your station."
-msgstr "Слышимые, сообщения, маяки, ваша станция."
+msgstr "Принятые станции, сообщения, маяки, своя станция."
 
 #: src/screens/advanced.rs:51
-#, fuzzy
 msgid "GPS, position, units, time zone, clock."
-msgstr "GPS, позиция, единицы, часовой пояс, часы."
+msgstr "GPS, координаты, единицы, часовой пояс, часы."
 
 #: src/screens/advanced.rs:52
-#, fuzzy
 msgid "Theme, layout, backlight, sounds, power."
 msgstr "Тема, вид, подсветка, звуки, питание."
 
 #: src/screens/advanced.rs:53
-#, fuzzy
 msgid "Timeout, VOX, mic gain, DTMF, callsign, ID."
-msgstr "Таймаут, VOX, усиление микр., DTMF, позывной, ID."
+msgstr "Лимит TX, VOX, усиление микр., DTMF, позывной, ID."
 
 #: src/screens/advanced.rs:54
-#, fuzzy
 msgid "Keys, links, PIN, region, receiver, reset."
-msgstr "Клавиши, связь, PIN, регион, приёмник, сброс."
+msgstr "Клавиши, подключения, PIN, регион, приёмник, сброс."
 
 #: src/screens/autoreply.rs:108
-#, fuzzy
 msgid "On, but no message yet: nothing is sent."
-msgstr "Вкл., но текста нет: ничего не передаётся."
+msgstr "Автоответ включён, но без текста не отправляется."
 
 #: src/screens/autoreply.rs:110
-#, fuzzy
 msgid "One reply per station, then none for 30 min."
 msgstr "Один ответ станции, затем пауза 30 мин."
 
 #: src/screens/browse.rs:49
-#, fuzzy
 msgid "Its settings, in place on the active slot"
-msgstr "Его настройки, на месте в активном слоте"
+msgstr "Настройки канала в активном слоте"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/browse.rs:49
-#, fuzzy
 msgctxt "rm08"
 msgid "Its settings, on the active slot"
-msgstr "Его настройки, в активном слоте"
+msgstr "Настройки канала в активном слоте"
 
 #: src/screens/browse.rs:50
-#, fuzzy
 msgid "Up to 16 characters"
 msgstr "До 16 символов"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/browse.rs:50
-#, fuzzy
 msgctxt "rm08"
 msgid "Up to 16 letters"
 msgstr "До 16 букв"
 
 #: src/screens/browse.rs:51
-#, fuzzy
 msgid "To another zone, or none"
 msgstr "В другую зону или без зоны"
 
 #: src/screens/browse.rs:52
-#, fuzzy
 msgid "Changes its place in its zone"
-msgstr "Меняет место в зоне"
+msgstr "Меняет место канала в зоне"
 
 #: src/screens/browse.rs:53
-#, fuzzy
 msgid "The active slot goes to this channel"
-msgstr "Активный слот переходит на этот канал"
+msgstr "Активный слот перейдёт на этот канал"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/browse.rs:53
-#, fuzzy
 msgctxt "rm08"
 msgid "The active slot goes to it"
-msgstr "Активный слот переходит на него"
+msgstr "Активный слот перейдёт на канал"
 
 #: src/screens/browse.rs:54
-#, fuzzy
 msgid "Left out of every scan"
-msgstr "Исключён из всех сканирований"
+msgstr "Исключить из всех сканов"
 
 #: src/screens/browse.rs:55
-#, fuzzy
 msgid "Out of the lists; still there by number"
-msgstr "Скрыт в списках; доступен по номеру"
+msgstr "Скрыт в списках, доступен по номеру"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/browse.rs:55
-#, fuzzy
 msgctxt "rm08"
 msgid "Out of lists; kept by number"
-msgstr "Скрыт в списках; есть по номеру"
+msgstr "Скрыт, доступен по номеру"
 
 #: src/screens/browse.rs:56
-#, fuzzy
 msgid "Asks first"
-msgstr "Спросит"
+msgstr "Подтверждение"
 
 #: src/screens/browse.rs:332
-#, fuzzy
 msgid "back in scans"
-msgstr "снова в скане"
+msgstr "Пропуск снят"
 
 #: src/screens/browse.rs:332
-#, fuzzy
 msgid "skipped in scans"
-msgstr "пропуск в скане"
+msgstr "Пропуск включён"
 
 #: src/screens/browse.rs:339
-#, fuzzy
 msgid "hidden in lists"
 msgstr "скрыт в списках"
 
 #: src/screens/browse.rs:339
-#, fuzzy
 msgid "shown in lists"
 msgstr "виден в списках"
 
 #: src/screens/browse.rs:354
-#, fuzzy
 msgid "256 channels at most"
 msgstr "не более 256 каналов"
 
 #: src/screens/browse.rs:455
-#, fuzzy
 msgid "pick A or B"
-msgstr "выберите A или B"
+msgstr "Выберите A/B"
 
 #: src/ui/rm08/browse.rs:170
-#, fuzzy
 msgid "A zone's channels, by number"
-msgstr "Каналы зоны, по номеру"
+msgstr "Каналы зоны по номерам"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:170
-#, fuzzy
 msgctxt "rm08"
 msgid "A zone's channels in order"
 msgstr "Каналы зоны по порядку"
 
 #: src/ui/rm08/browse.rs:172
-#, fuzzy
 msgid "Every channel, zoned or not"
 msgstr "Все каналы, в зонах и без"
 
 #: src/ui/rm08/browse.rs:173
-#, fuzzy
 msgid "Channels heard lately, from the event log"
-msgstr "Недавно слышимые каналы, из журнала"
+msgstr "Недавно принятые каналы (из журнала)"
 
 #: src/ui/rm08/browse.rs:174
-#, fuzzy
 msgid "Channels with a position, nearest first"
-msgstr "Каналы с позицией, ближние первыми"
+msgstr "Каналы с координатами, сначала ближайшие"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:174
-#, fuzzy
 msgctxt "rm08"
 msgid "Channels with a place, nearest first"
-msgstr "Каналы с местом, ближние первыми"
+msgstr "Каналы с координатами, сначала ближайшие"
 
 #: src/ui/rm08/browse.rs:175
-#, fuzzy
 msgid "Saved FM stations: the FM screen's OK"
-msgstr "FM-станции: OK на экране FM"
+msgstr "FM-станции, сохранённые через OK на экране FM"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:175
-#, fuzzy
 msgctxt "rm08"
 msgid "FM stations saved with Push or MENU on the FM screen"
-msgstr "FM-станции, сохранённые Push или MENU на экране FM"
+msgstr "FM-станции, сохранённые через Push или MENU на экране FM"
 
 #: src/ui/rm08/browse.rs:176
-#, fuzzy
 msgid "Every channel on this band"
 msgstr "Все каналы этого диапазона"
 
