@@ -34,18 +34,24 @@ Termini adottati, con una nota dove il significato dipende dal contesto.
 
 | Inglese | Italiano | Nota |
 | --- | --- | --- |
+| ack, acknowledge | conferma | "ack" solo come sigla mostrata dalla radio |
 | APRS path | path | |
+| band plan | band plan | |
+| band scope | analizzatore di spettro | "scope" sullo schermo della radio |
 | beacon | beacon | verbo: "inviare un beacon" |
 | busy lockout | blocco canale occupato | |
 | callsign | nominativo | |
 | capitals | maiuscole | |
+| card | scheda | "la scheda dello slot" |
 | carrier | portante | |
 | channel | canale | |
 | digipeater | digipeater | |
+| digit | numero, cifra | "numero" il tasto: "Tieni premuto un numero"; "cifra" in un codice: "sei cifre", "cifre DTMF" |
 | end tone | roger beep | |
 | grid, grid square | locatore | |
 | hang time (VOX) | coda VOX | dentro il menu VOX: "Quanto resta in TX dopo che parli." |
-| hold (un tasto) | tieni | "Tieni MENU" |
+| heard (stazioni APRS) | ricevute | |
+| hold (un tasto) | tieni, tieni premuto | "Tieni MENU" sulla radio, dove lo spazio è poco; "Tieni premuto MENU" sul sito e nella guida |
 | keep (un valore) | salva, conferma | "tieni" è riservato a "hold" |
 | keep (com'era) | lascia | "BACK lascia lo shift di prima" |
 | keyed, key-up | in TX, al PTT | |
@@ -53,14 +59,16 @@ Termini adottati, con una nota dove il significato dipende dal contesto.
 | mic gain | guadagno mic | |
 | mode (nome di un campo) | modo | "modo o passo fuori limiti" |
 | mode (in una frase) | modalità | "un'altra modalità usa il ricevitore" |
-| offset (del ponte) | shift | |
+| Night red (tema) | rosso notte | |
+| offset (del ripetitore) | shift | |
 | offset (dell'orologio) | scarto | |
+| on the air | in aria | "andare in aria" per trasmettere |
 | out of range | fuori limiti | valore non ammesso |
 | pass (di un satellite) | passaggio | |
 | priority channel | canale prioritario | |
-| range (di frequenze) | intervallo | "Intervalli da scandire" |
+| range (di frequenze) | intervallo | "Intervalli da scansionare" |
 | range (distanza) | raggio | "nessun canale nel raggio" |
-| repeater | ponte | |
+| repeater | ripetitore | "ponte" è la forma parlata; "ponte radio" è un'altra cosa |
 | resume (della scansione) | ripresa | |
 | scan | scansione | |
 | slot | slot | |
@@ -68,10 +76,12 @@ Termini adottati, con una nota dove il significato dipende dal contesto.
 | squelch | squelch | |
 | stock firmware | firmware originale | |
 | subtone | subtono | |
-| tail | coda squelch | "coda" da sola può indicare quella del ponte |
+| tail | coda squelch | "coda" da sola può indicare quella del ripetitore |
 | timeout | timeout | |
+| tone burst, 1750 Hz burst | tono di chiamata | |
 | up to, at most | max | "max 16 caratteri" |
 | uplink, downlink | uplink, downlink | |
+| voice (modo di trasmettere) | fonia | "voce" per la voce di una persona: "a comando vocale" |
 | waypoint | waypoint | invariato al plurale |
 | zone | zona | |
 
@@ -87,9 +97,7 @@ Termini per cui l'uso tra i radioamatori è diviso o i riscontri sono insufficie
 | custom | custom | personalizzato, dove c'è spazio |
 | dialer (DTMF) | tastiera DTMF | combinatore, compositore |
 | frequency counter | frequenzimetro | contatore |
-| heard (elenco APRS) | ascoltate | ricevute |
 | page (messaggio pager) | messaggio | chiamata |
-| scope | scope | spettro |
 | simplex | simplex | diretta |
 | skip | salta, saltato | ignora, skip |
 | step | passo | step |
