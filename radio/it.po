@@ -281,7 +281,7 @@ msgstr "Watch, ripresa, priorità, intervalli, freq saltate."
 
 #: src/screens/advanced.rs:47
 msgid "Browse channels and zones, add a repeater."
-msgstr "Sfoglia canali e zone, aggiungi un ponte."
+msgstr "Sfoglia canali e zone, aggiungi un ripetitore."
 
 #: src/screens/advanced.rs:48
 msgid "FM, scope, counter, HF, crossband, tones, ACARS."
@@ -293,7 +293,7 @@ msgstr "Registro eventi, pager, DTMF, allerte meteo."
 
 #: src/screens/advanced.rs:50
 msgid "Heard, messages, beacons, your station."
-msgstr "Ascoltate, messaggi, beacon, la tua stazione."
+msgstr "Ricevute, messaggi, beacon, la tua stazione."
 
 #: src/screens/advanced.rs:51
 msgid "GPS, position, units, time zone, clock."
@@ -712,13 +712,13 @@ msgstr "Digita il numero del canale, poi Push o MENU."
 
 #: src/screens/entry.rs:754
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
-msgstr "Lo shift del ponte in MHz: 7*6 è 7.6. Su lo fa +, Giù -; OK lo salva."
+msgstr "Lo shift del ripetitore in MHz: 7*6 è 7.6. Su lo fa +, Giù -; OK lo salva."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:754
 msgctxt "rm08"
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; Push or MENU keeps it."
-msgstr "Lo shift del ponte in MHz: 7*6 è 7.6. Su lo fa +, Giù -; Push o MENU lo salva."
+msgstr "Lo shift del ripetitore in MHz: 7*6 è 7.6. Su lo fa +, Giù -; Push o MENU lo salva."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/entry.rs:754
@@ -800,7 +800,7 @@ msgstr "Controlla i canali prioritari."
 #: src/screens/groups.rs:156
 #, fuzzy
 msgid "Named ranges to scan."
-msgstr "Intervalli da scandire."
+msgstr "Intervalli da scansionare."
 
 #: src/screens/groups.rs:157
 #, fuzzy
@@ -914,7 +914,7 @@ msgstr "SAME e i codici della tua zona."
 #: src/screens/groups.rs:186
 #, fuzzy
 msgid "A repeater's Morse ID on the card. Uses more battery."
-msgstr "ID Morse di un ponte sulla scheda. Più batteria."
+msgstr "ID Morse di un ripetitore sulla scheda. Più batteria."
 
 #: src/screens/groups.rs:187
 #, fuzzy
@@ -929,7 +929,7 @@ msgstr "Messaggi APRS per te: scheda sulla home o avviso di 3 s."
 #: src/screens/groups.rs:191
 #, fuzzy
 msgid "Stations heard, newest first."
-msgstr "Stazioni ascoltate, più recenti prima."
+msgstr "Stazioni ricevute, più recenti prima."
 
 #: src/screens/groups.rs:192
 #, fuzzy
@@ -1032,7 +1032,7 @@ msgstr "Usata quando manca il fix."
 #: src/screens/groups.rs:214
 #, fuzzy
 msgid "Dark, daylight, night red, cyberpunk or colour."
-msgstr "Scuro, giorno, notte rosso, cyberpunk o colore."
+msgstr "Scuro, giorno, rosso notte, cyberpunk o colore."
 
 #: src/screens/groups.rs:215
 #, fuzzy
@@ -1443,7 +1443,7 @@ msgstr "Retroilluminazione off dopo questo."
 #: src/screens/groups.rs:331
 #, fuzzy
 msgid "1-10; night red keeps its own."
-msgstr "1-10; notte rosso ha la sua."
+msgstr "1-10; rosso notte ha la sua."
 
 #: src/screens/groups.rs:332
 #, fuzzy
@@ -1582,7 +1582,7 @@ msgstr "Senti le cifre che invii."
 #: src/screens/groups.rs:369
 #, fuzzy
 msgid "Wait after key-up so a repeater opens."
-msgstr "Attesa dopo il PTT perché il ponte si apra."
+msgstr "Attesa dopo il PTT perché il ripetitore si apra."
 
 #: src/screens/groups.rs:372
 #, fuzzy
@@ -1597,7 +1597,7 @@ msgstr "Invia il tuo nominativo in CW."
 #: src/screens/groups.rs:376
 #, fuzzy
 msgid "CTCSS/DCS strength: raise for a deaf repeater."
-msgstr "Livello CTCSS/DCS: alzalo per un ponte sordo."
+msgstr "Livello CTCSS/DCS: alzalo per un ripetitore sordo."
 
 #: src/screens/groups.rs:377
 #, fuzzy
@@ -1652,7 +1652,7 @@ msgstr "Codice, nome e pressione di ogni tasto."
 #: src/screens/groups.rs:389
 #, fuzzy
 msgid "What holding each digit on home does."
-msgstr "Cosa fa tenere ogni cifra in home."
+msgstr "Cosa fa ogni numero tenuto in home."
 
 #: src/screens/groups.rs:390
 #, fuzzy
@@ -1997,7 +1997,7 @@ msgstr "Ricevuti, inviati e scrivi"
 #: src/screens/opts.rs:165
 #, fuzzy
 msgid "Stations heard, newest first"
-msgstr "Stazioni ascoltate, più recenti prima"
+msgstr "Stazioni ricevute, più recenti prima"
 
 #: src/screens/opts.rs:166
 #, fuzzy
@@ -2017,7 +2017,7 @@ msgstr "Tutto il decodificato e registrato"
 #: src/screens/opts.rs:169
 #, fuzzy
 msgid "Stations return when heard"
-msgstr "Le stazioni tornano quando ascoltate"
+msgstr "Le stazioni tornano quando ricevute"
 
 #: src/screens/opts.rs:170
 #, fuzzy
@@ -2112,7 +2112,7 @@ msgstr "Via il contatto; restano i messaggi"
 
 #: src/screens/opts.rs:199
 msgid "Its page, when it is in the heard list"
-msgstr "La sua pagina, se è tra le ascoltate"
+msgstr "La sua pagina, se è tra le ricevute"
 
 #: src/screens/opts.rs:468
 #, fuzzy
@@ -2797,7 +2797,7 @@ msgstr "Solo RX qui: sotto 18 MHz, USB, LSB e CW sono sull'SI4732."
 #: src/screens/transmit.rs:672
 #, fuzzy
 msgid "The crossband repeater is running. Any key on its screen stops it."
-msgstr "Il ponte crossband è attivo. Un tasto nella sua schermata lo ferma."
+msgstr "Il ripetitore crossband è attivo. Un tasto nella sua schermata lo ferma."
 
 #: src/screens/transmit.rs:674
 #, fuzzy
@@ -2989,14 +2989,14 @@ msgstr "Rifiuta il TX se il canale è occupato."
 #: src/slot.rs:514
 #, fuzzy
 msgid "Listen on the repeater's input. Hold *, PTT A."
-msgstr "Ascolta l'ingresso del ponte. Tieni *, PTT A."
+msgstr "Ascolta l'ingresso del ripetitore. Tieni *, PTT A."
 
 #. the RM-08's wording (its own key names)
 #: src/slot.rs:514
 #, fuzzy
 msgctxt "rm08"
 msgid "Listen on the repeater's input. Hold *, then PTT."
-msgstr "Ascolta l'ingresso del ponte. Tieni *, poi PTT."
+msgstr "Ascolta l'ingresso del ripetitore. Tieni *, poi PTT."
 
 #: src/term/cmd.rs:374
 #, fuzzy
@@ -3141,7 +3141,7 @@ msgstr "{} {}: radio piena o occupata; riprova"
 #: src/term/cmd.rs:1045
 #, fuzzy
 msgid "zone {}: its name in quotes, e.g. zone {} \"Repeaters\""
-msgstr "zone {}: il nome tra virgolette, es. zone {} \"Ponti\""
+msgstr "zone {}: il nome tra virgolette, es. zone {} \"Ripetitori\""
 
 #: src/term/cmd.rs:1051
 #, fuzzy
@@ -3348,7 +3348,7 @@ msgstr "xb start: non ora: la radio mostra {}"
 
 #: src/term/cmd.rs:2032
 msgid "xb start: channel-only mode (PIN-5): no repeater"
-msgstr "xb start: modalità solo canali (PIN-5): niente ponte"
+msgstr "xb start: modalità solo canali (PIN-5): niente ripetitore"
 
 #: src/term/cmd.rs:2040
 #, fuzzy
@@ -3358,12 +3358,12 @@ msgstr "xb start: impossibile avviare: {}"
 #: src/term/cmd.rs:2045
 #, fuzzy
 msgid "xb stop: the repeater isn't running"
-msgstr "xb stop: il ponte non è attivo"
+msgstr "xb stop: il ripetitore non è attivo"
 
 #: src/term/cmd.rs:2050
 #, fuzzy
 msgid "xb, xb start or xb stop: the crossband repeater"
-msgstr "xb, xb start o xb stop: il ponte crossband"
+msgstr "xb, xb start o xb stop: il ripetitore crossband"
 
 #: src/term/cmd.rs:2115
 #, fuzzy
@@ -3433,7 +3433,7 @@ msgstr "ch: i MHz RX dopo il nome"
 #: src/term/cmd.rs:1041
 #, fuzzy
 msgid "zone: which zone, e.g. zone 2 \"Repeaters\""
-msgstr "zone: quale zona, es. zone 2 \"Ponti\""
+msgstr "zone: quale zona, es. zone 2 \"Ripetitori\""
 
 #: src/term/cmd.rs:1082
 #, fuzzy
@@ -3740,7 +3740,7 @@ msgstr "  gps                    l'ultima frase GGA del GPS, età e quote"
 #: src/term/cmd.rs:3067
 #, fuzzy
 msgid "  xb   xb start  xb stop the crossband repeater: its state; start it as its # does; stop it"
-msgstr "  xb   xb start  xb stop ponte crossband: stato; avvia come il suo #; ferma"
+msgstr "  xb   xb start  xb stop ripetitore crossband: stato; avvia come il suo #; ferma"
 
 #: src/term/cmd.rs:3073
 #, fuzzy
