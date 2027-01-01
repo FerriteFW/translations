@@ -315,14 +315,12 @@ msgid "no position"
 msgstr "nincs pozíció"
 
 #: src/local.rs:215
-#, fuzzy
 msgid "no channels in range"
-msgstr "nincs csatorna tartományban"
+msgstr "nincs csatorna a tartományban"
 
 #: src/screens/advanced.rs:46
-#, fuzzy
 msgid "Watch, resume, priority, ranges, skips."
-msgstr "Figyelés, folytatás, prioritás, tartomány, kihagyás."
+msgstr "Figyelés, folytatás, prioritás, tartományok, kihagyások."
 
 #: src/screens/advanced.rs:47
 #, fuzzy
@@ -421,9 +419,8 @@ msgid "The active slot goes to it"
 msgstr "Az aktív slot erre vált"
 
 #: src/screens/browse.rs:54
-#, fuzzy
 msgid "Left out of every scan"
-msgstr "Kimarad minden pásztázásból"
+msgstr "Kimarad minden szkennelésből"
 
 #: src/screens/browse.rs:55
 #, fuzzy
@@ -443,14 +440,12 @@ msgid "Asks first"
 msgstr "Előbb rákérdez"
 
 #: src/screens/browse.rs:332
-#, fuzzy
 msgid "back in scans"
-msgstr "újra pásztázásban"
+msgstr "újra szkennelésben"
 
 #: src/screens/browse.rs:332
-#, fuzzy
 msgid "skipped in scans"
-msgstr "pásztázáskor kihagyva"
+msgstr "szkenneléskor kihagyva"
 
 #: src/screens/browse.rs:339
 #, fuzzy
@@ -548,9 +543,8 @@ msgid "Knob steps 1, BAND 10 up; Push or MENU sets it"
 msgstr "Tekerő 1-esével, BAND 10 fel; Push vagy MENU beállítja"
 
 #: src/screens/confirm.rs:83
-#, fuzzy
 msgid "Every setting and the PIN, channels, zones, range presets, the home channel, messages, the event log, waypoints. Setup runs again."
-msgstr "Minden beállítás és a PIN, csatornák, zónák, tartomány-profilok, kezdőcsatorna, üzenetek, eseménynapló, útpontok. A beállítás újraindul."
+msgstr "Minden beállítás és a PIN, csatornák, zónák, tartomány-profilok, a kezdőcsatorna, üzenetek, az eseménynapló, útpontok. A beállítás újraindul."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:83
@@ -672,9 +666,8 @@ msgid "in the channel"
 msgstr "a csatornában"
 
 #: src/screens/contacts.rs:294
-#, fuzzy
 msgid "none selected"
-msgstr "nincs kijelölve"
+msgstr "egyik sincs kijelölve"
 
 #: src/screens/contacts.rs:305
 #, fuzzy
@@ -853,9 +846,8 @@ msgid "Which slots are heard besides the active one."
 msgstr "Mely slotok hallhatók az aktív mellett."
 
 #: src/screens/groups.rs:154
-#, fuzzy
 msgid "When a stopped scan moves on."
-msgstr "Mikor folytatódik a megállt pásztázás."
+msgstr "Mikor folytatódik a megállt szkennelés."
 
 #: src/screens/groups.rs:155
 #, fuzzy
@@ -863,14 +855,12 @@ msgid "Look at the priority channels."
 msgstr "Prioritási csatornák figyelése."
 
 #: src/screens/groups.rs:156
-#, fuzzy
 msgid "Named ranges to scan."
-msgstr "Pásztázandó tartományok."
+msgstr "Szkennelendő tartományok."
 
 #: src/screens/groups.rs:157
-#, fuzzy
 msgid "Frequencies * skipped in this scan."
-msgstr "*-gal kihagyott frekvenciák ebben a pásztázásban."
+msgstr "*-gal kihagyott frekvenciák ebben a szkennelésben."
 
 #: src/screens/groups.rs:158
 #, fuzzy
@@ -878,9 +868,8 @@ msgid "VHF and UHF at once. Pauses Watch; more battery."
 msgstr "VHF és UHF egyszerre. Szünetelteti a figyelést; több fogyasztás."
 
 #: src/screens/groups.rs:159
-#, fuzzy
 msgid "Pause time, direction, scan inputs, return to."
-msgstr "Várakozás, irány, pásztázási bemenetek, visszatérés."
+msgstr "Várakozás, irány, szkennelési bemenetek, visszatérés."
 
 #: src/screens/groups.rs:162
 #, fuzzy
@@ -893,9 +882,8 @@ msgid "Frequency, shift, tone, name."
 msgstr "Frekvencia, eltolás, hang, név."
 
 #: src/screens/groups.rs:164
-#, fuzzy
 msgid "Name, scan options, priority channels."
-msgstr "Név, pásztázási opciók, prioritási csatornák."
+msgstr "Név, szkennelési opciók, prioritási csatornák."
 
 #: src/screens/groups.rs:165
 #, fuzzy
@@ -908,14 +896,12 @@ msgid "Channels this near to you, nearest first (GPS or 0 6 9)."
 msgstr "Ilyen közeli csatornák, legközelebbi elöl (GPS vagy 0 6 9)."
 
 #: src/screens/groups.rs:167
-#, fuzzy
 msgid "Step, AGC, radio monitor, sleep timer."
-msgstr "Lépés, AGC, rádiófigyelés, elalvási időzítő."
+msgstr "Lépésköz, AGC, rádiófigyelés, elalvási időzítő."
 
 #: src/screens/groups.rs:170
-#, fuzzy
 msgid "Bars, step, speed, trigger, waterfall."
-msgstr "Oszlopok, lépés, sebesség, trigger, vízesés."
+msgstr "Oszlopok, lépésköz, sebesség, trigger, vízesés."
 
 #: src/screens/groups.rs:171
 #, fuzzy
@@ -1239,9 +1225,8 @@ msgid "# on home pauses watch this long."
 msgstr "#: a figyelés szünetének hossza."
 
 #: src/screens/groups.rs:254
-#, fuzzy
 msgid "Scan up or down."
-msgstr "Pásztázás fel vagy le."
+msgstr "Szkennelés fel vagy le."
 
 #: src/screens/groups.rs:255
 #, fuzzy
