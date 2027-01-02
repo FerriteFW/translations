@@ -30,9 +30,8 @@ msgid "KISS on: one engine at a time"
 msgstr "KISS activo: un motor a la vez"
 
 #: src/link.rs:1326
-#, fuzzy
 msgid "Hybrid mode off: subscribe to frames first"
-msgstr "Modo híbrido off: suscríbete a tramas antes"
+msgstr "Modo híbrido off: suscríbete primero a tramas"
 
 #: src/link.rs:1331
 #, fuzzy
@@ -65,9 +64,8 @@ msgid "name: 1 to 16 printable characters"
 msgstr "nombre: 1 a 16 caracteres imprimibles"
 
 #: src/link.rs:2271
-#, fuzzy
 msgid "resume out of range"
-msgstr "reanudar fuera de rango"
+msgstr "reanudación fuera de rango"
 
 #: src/link.rs:2275
 #, fuzzy
@@ -105,9 +103,8 @@ msgid "source: 0 marked, 1 APRS, 2 link, 3 grid"
 msgstr "fuente: 0 marcado, 1 APRS, 2 enlace, 3 cuadrícula"
 
 #: src/link/lists.rs:225
-#, fuzzy
 msgid "2032 waypoints"
-msgstr "2032 puntos"
+msgstr "2032 puntos de ruta"
 
 #: src/link/lists.rs:240
 #, fuzzy
@@ -210,9 +207,8 @@ msgid "Callsign over 6: APRS can't carry it"
 msgstr "Indicativo de más de 6: APRS no lo admite"
 
 #: src/link/sub.rs:734
-#, fuzzy
 msgid "to: 1-9 capitals, digits and -"
-msgstr "a: 1-9 mayúsculas, dígitos y -"
+msgstr "para: 1-9 mayúsculas, dígitos y -"
 
 #: src/link/sub.rs:737
 #, fuzzy
@@ -245,9 +241,8 @@ msgid "ambiguity, Mic-E or telemetry out of range"
 msgstr "ambigüedad, Mic-E o telemetría fuera de rango"
 
 #: src/link/sub.rs:887
-#, fuzzy
 msgid "smart beaconing: preset 0-3; each value in range, the slow speed under the fast"
-msgstr "smart beaconing: preset 0-3; cada valor en rango, la velocidad lenta bajo la rápida"
+msgstr "smart beaconing: preset 0-3; cada valor en rango, la velocidad lenta menor que la rápida"
 
 #: src/link/sub.rs:895
 #, fuzzy
@@ -325,9 +320,8 @@ msgid "Watch, resume, priority, ranges, skips."
 msgstr "Vigilancia, reanudar, prioridad, rangos, omitidos."
 
 #: src/screens/advanced.rs:47
-#, fuzzy
 msgid "Browse channels and zones, add a repeater."
-msgstr "Ver canales y zonas, añadir un repetidor."
+msgstr "Ver canales y zonas, agregar un repetidor."
 
 #: src/screens/advanced.rs:48
 #, fuzzy
@@ -335,9 +329,8 @@ msgid "FM, scope, counter, HF, crossband, tones, ACARS."
 msgstr "FM, scope, contador, HF, banda cruzada, tonos, ACARS."
 
 #: src/screens/advanced.rs:49
-#, fuzzy
 msgid "Event log, pagers, DTMF, weather alerts."
-msgstr "Registro, buscas, DTMF, alertas meteo."
+msgstr "Registro, pagers, DTMF, alertas de clima."
 
 #: src/screens/advanced.rs:50
 #, fuzzy
@@ -345,9 +338,8 @@ msgid "Heard, messages, beacons, your station."
 msgstr "Oídas, mensajes, balizas, tu estación."
 
 #: src/screens/advanced.rs:51
-#, fuzzy
 msgid "GPS, position, units, time zone, clock."
-msgstr "GPS, posición, unidades, huso horario, reloj."
+msgstr "GPS, posición, unidades, zona horaria, reloj."
 
 #: src/screens/advanced.rs:52
 #, fuzzy
@@ -426,16 +418,14 @@ msgid "Left out of every scan"
 msgstr "Fuera de todo escaneo"
 
 #: src/screens/browse.rs:55
-#, fuzzy
 msgid "Out of the lists; still there by number"
-msgstr "Fuera de las listas; sigue por número"
+msgstr "Fuera de listas; accesible por número"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/browse.rs:55
-#, fuzzy
 msgctxt "rm08"
 msgid "Out of lists; kept by number"
-msgstr "Fuera de listas; queda por número"
+msgstr "Sin listar; se usa por número"
 
 #: src/screens/browse.rs:56
 #, fuzzy
@@ -443,9 +433,8 @@ msgid "Asks first"
 msgstr "Pregunta antes"
 
 #: src/screens/browse.rs:332
-#, fuzzy
 msgid "back in scans"
-msgstr "escanea de nuevo"
+msgstr "vuelve a los escaneos"
 
 #: src/screens/browse.rs:332
 #, fuzzy
